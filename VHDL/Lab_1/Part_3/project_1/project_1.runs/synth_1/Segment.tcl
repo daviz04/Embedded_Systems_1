@@ -58,13 +58,9 @@ if {$::dispatch::connected} {
 OPTRACE "synth_1" START { ROLLUP_AUTO }
 set_param chipscope.maxJobs 5
 set_param general.usePosixSpawnForFork 1
-set_param checkpoint.writeSynthRtdsInDcp 1
 set_param xicom.use_bs_reader 1
-set_msg_config -id {Common 17-41} -limit 10000000
-set_msg_config -id {Synth 8-256} -limit 10000
-set_msg_config -id {Synth 8-638} -limit 10000
 OPTRACE "Creating in-memory project" START { }
-create_project -in_memory -part xc7vx485tffg1157-1
+create_project -in_memory -part xc7s50csga324-1
 
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
@@ -91,10 +87,12 @@ read_xdc C:/Users/DAVIDROBERTOTAPIACAI/Documents/Embedded_Systems/VHDL/Lab_1/Par
 set_property used_in_implementation false [get_files C:/Users/DAVIDROBERTOTAPIACAI/Documents/Embedded_Systems/VHDL/Lab_1/Part_3/project_1/project_1.srcs/constrs_1/imports/Part_3/BOOLEAN_Master_xdc.xdc]
 
 set_param ips.enableIPCacheLiteLoad 1
+
+read_checkpoint -auto_incremental -incremental C:/Users/DAVIDROBERTOTAPIACAI/Documents/Embedded_Systems/VHDL/Lab_1/Part_3/project_1/project_1.srcs/utils_1/imports/synth_1/Segment.dcp
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }
-synth_design -top Segment -part xc7vx485tffg1157-1
+synth_design -top Segment -part xc7s50csga324-1
 OPTRACE "synth_design" END { }
 if { [get_msg_config -count -severity {CRITICAL WARNING}] > 0 } {
  send_msg_id runtcl-6 info "Synthesis results are not added to the cache due to CRITICAL_WARNING"

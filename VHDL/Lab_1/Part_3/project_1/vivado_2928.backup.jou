@@ -1,0 +1,31 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu Nov 26 13:46:12 2026
+# Process ID         : 2928
+# Current directory  : C:/Users/DAVIDROBERTOTAPIACAI/Documents/Embedded_Systems/VHDL/Lab_1/Part_3/project_1
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent16780 C:\Users\DAVIDROBERTOTAPIACAI\Documents\Embedded_Systems\VHDL\Lab_1\Part_3\project_1\project_1.xpr
+# Log file           : C:/Users/DAVIDROBERTOTAPIACAI/Documents/Embedded_Systems/VHDL/Lab_1/Part_3/project_1/vivado.log
+# Journal file       : C:/Users/DAVIDROBERTOTAPIACAI/Documents/Embedded_Systems/VHDL/Lab_1/Part_3/project_1\vivado.jou
+# Running On         : S-6J13R04
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13500
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 16853 MB
+# Swap memory        : 2550 MB
+# Total Virtual      : 19403 MB
+# Available Virtual  : 10636 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/DAVIDROBERTOTAPIACAI/Documents/Embedded_Systems/VHDL/Lab_1/Part_3/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+reorder_files -fileset constrs_1 -after C:/Users/DAVIDROBERTOTAPIACAI/Documents/Embedded_Systems/VHDL/Lab_1/Part_3/project_1/project_1.srcs/constrs_1/imports/Part_3/BOOLEAN_Master_xdc.xdc C:/Users/DAVIDROBERTOTAPIACAI/Documents/Embedded_Systems/VHDL/Lab_1/Part_3/project_1/project_1.srcs/constrs_1/imports/Part_3/BOOLEAN_Master_xdc.xdc
+reorder_files -fileset constrs_1 -before C:/Users/DAVIDROBERTOTAPIACAI/Documents/Embedded_Systems/VHDL/Lab_1/Part_3/project_1/project_1.srcs/constrs_1/imports/Part_3/BOOLEAN_Master_xdc.xdc C:/Users/DAVIDROBERTOTAPIACAI/Documents/Embedded_Systems/VHDL/Lab_1/Part_3/project_1/project_1.srcs/constrs_1/imports/Part_3/BOOLEAN_Master_xdc.xdc
+reset_run synth_1
+launch_runs synth_1 -jobs 10
+wait_on_run synth_1

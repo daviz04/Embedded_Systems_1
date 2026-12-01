@@ -72,6 +72,9 @@ begin
         elsif(X = "1001") then
         Y <= "0000100";
         
+        else
+        Y <= "1111111";
+        
         end if;
     end process;
 end Behav_Segment;
