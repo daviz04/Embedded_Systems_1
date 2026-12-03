@@ -1,0 +1,5 @@
+set_property SRC_FILE_INFO {cfile:C:/Users/DAVIDROBERTOTAPIACAI/Documents/Embedded_Systems/VHDL/Lab_2/Part_1/project_1/project_1.srcs/constrs_1/imports/Part_1/BOOLEAN_Master_xdc.xdc rfile:../../../project_1.srcs/constrs_1/imports/Part_1/BOOLEAN_Master_xdc.xdc id:1} [current_design]
+set_property src_info {type:XDC file:1 line:3 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict {PACKAGE_PIN F14 IOSTANDARD LVCMOS33} [get_ports {CLOCK}]
+set_property src_info {type:XDC file:1 line:28 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict {PACKAGE_PIN G1 IOSTANDARD LVCMOS33} [get_ports {myclk}]

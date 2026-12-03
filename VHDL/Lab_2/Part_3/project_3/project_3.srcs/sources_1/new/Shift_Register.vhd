@@ -38,21 +38,31 @@ use IEEE.STD_LOGIC_UNSIGNED.ALL;
 
 entity Shift_Register is
     Port ( CLOCK, SI : in STD_LOGIC;
-           PO    : out STD_LOGIC_VECTOR (7 downto 0));
+           PO   : out STD_LOGIC_VECTOR (7 downto 0);
+           myclk: out STD_LOGIC);
 end Shift_Register;
 
 architecture Behav_Shift of Shift_Register is
-signal myclk: std_logic;
-signal mycount: std_logic_vector (27 downto 0) := "0000000" ;
-signal temp: std_logic_vector (7 downto 0) := "00";
+signal mycount: std_logic_vector(27 downto 0):= X"0000000";
+signal myclk_next: std_logic;
+signal temp: std_logic_vector(7 downto 0):="00000000";
+begin
+CLK_PROCESS: process(CLOCK) 
+    begin
+    if(rising_edge(CLOCK)) then
+    mycount <= mycount + 1;
+    end if;
+end process;
 
-begin   
-    process (CLOCK)
-        BEGIN
-            if(rising_edge(CLOCK)) then
-            mycount <= mycount + 1;
-            end if;
-    end process;
+myclk_next <= mycount(26);
+myclk <= myclk_next;
 
+CONV_PROCESS: process(myclk_next) 
+    begin
+    if(rising_edge(myclk_next)) then
+    temp <= temp(6 downto 0) & SI;
+    end if;
+end process;
 
+PO <= temp;
 end Behav_Shift;
