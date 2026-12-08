@@ -32,7 +32,7 @@ use IEEE.STD_LOGIC_1164.ALL;
 --use UNISIM.VComponents.all;
 
 entity full_adder is
-    Port ( A1, B1 : in STD_LOGIC;
+    Port ( A1, B1, Cin1 : in STD_LOGIC;
            Sum, Co : out STD_LOGIC);
 end full_adder;
 
@@ -66,7 +66,7 @@ begin
             Cout => Cout2
         );
 
-    -- Compuerta OR para el acarreo de salida final
+    -- Or operation for Co
     Co <= Cout1 or Cout2;
    
 end Behav_Full_Adder;

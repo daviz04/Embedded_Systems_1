@@ -1,8 +1,8 @@
-Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
-| Date         : Tue Dec  8 12:05:47 2026
-| Host         : S-6J13R04 running 64-bit major release  (build 9200)
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Tue Dec  8 21:14:50 2026
+| Host         : DavidLaptop running 64-bit major release  (build 9200)
 | Command      : report_timing_summary -max_paths 10 -routable_nets -report_unconstrained -file half_adder_timing_summary_routed.rpt -pb half_adder_timing_summary_routed.pb -rpx half_adder_timing_summary_routed.rpx -warn_on_violation
 | Design       : half_adder
 | Device       : 7s50-csga324
@@ -226,7 +226,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    V2                                                0.000     0.000 r  A (IN)
+    V2                                                0.000     0.000 r  A
                          net (fo=0)                   0.000     0.000    A
     V2                   IBUF (Prop_ibuf_I_O)         1.461     1.461 r  A_IBUF_inst/O
                          net (fo=2, routed)           1.213     2.674    A_IBUF
@@ -234,7 +234,7 @@ Slack:                    inf
                          net (fo=1, routed)           3.103     5.926    Cout_OBUF
     G2                   OBUF (Prop_obuf_I_O)         3.722     9.649 r  Cout_OBUF_inst/O
                          net (fo=0)                   0.000     9.649    Cout
-    G2                                                                r  Cout (OUT)
+    G2                                                                r  Cout
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -249,7 +249,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    V2                                                0.000     0.000 r  A (IN)
+    V2                                                0.000     0.000 r  A
                          net (fo=0)                   0.000     0.000    A
     V2                   IBUF (Prop_ibuf_I_O)         1.461     1.461 r  A_IBUF_inst/O
                          net (fo=2, routed)           1.213     2.674    A_IBUF
@@ -257,7 +257,7 @@ Slack:                    inf
                          net (fo=1, routed)           2.806     5.604    Sum_OBUF
     G1                   OBUF (Prop_obuf_I_O)         3.520     9.124 r  Sum_OBUF_inst/O
                          net (fo=0)                   0.000     9.124    Sum
-    G1                                                                r  Sum (OUT)
+    G1                                                                r  Sum
   -------------------------------------------------------------------    -------------------
 
 
@@ -278,7 +278,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    U2                                                0.000     0.000 r  B (IN)
+    U2                                                0.000     0.000 r  B
                          net (fo=0)                   0.000     0.000    B
     U2                   IBUF (Prop_ibuf_I_O)         0.222     0.222 r  B_IBUF_inst/O
                          net (fo=2, routed)           0.322     0.544    B_IBUF
@@ -286,7 +286,7 @@ Slack:                    inf
                          net (fo=1, routed)           0.826     1.415    Sum_OBUF
     G1                   OBUF (Prop_obuf_I_O)         1.221     2.637 r  Sum_OBUF_inst/O
                          net (fo=0)                   0.000     2.637    Sum
-    G1                                                                r  Sum (OUT)
+    G1                                                                r  Sum
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -301,7 +301,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    U2                                                0.000     0.000 r  B (IN)
+    U2                                                0.000     0.000 r  B
                          net (fo=0)                   0.000     0.000    B
     U2                   IBUF (Prop_ibuf_I_O)         0.222     0.222 r  B_IBUF_inst/O
                          net (fo=2, routed)           0.322     0.544    B_IBUF
@@ -309,7 +309,7 @@ Slack:                    inf
                          net (fo=1, routed)           0.947     1.539    Cout_OBUF
     G2                   OBUF (Prop_obuf_I_O)         1.283     2.822 r  Cout_OBUF_inst/O
                          net (fo=0)                   0.000     2.822    Cout
-    G2                                                                r  Cout (OUT)
+    G2                                                                r  Cout
   -------------------------------------------------------------------    -------------------
 
 

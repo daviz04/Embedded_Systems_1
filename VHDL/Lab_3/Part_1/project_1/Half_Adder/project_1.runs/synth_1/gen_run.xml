@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7s50csga324-1" LaunchTime="1796731461">
+<GenRun Id="synth_1" LaunchPart="xc7s50csga324-1" LaunchTime="1796764318">
   <File Type="PA-TCL" Name="half_adder.tcl"/>
-  <File Type="RDS-PROPCONSTRS" Name="half_adder_drc_synth.rpt"/>
   <File Type="REPORTS-TCL" Name="half_adder_reports.tcl"/>
   <File Type="RDS-RDS" Name="half_adder.vds"/>
+  <File Type="RDS-PROPCONSTRS" Name="half_adder_drc_synth.rpt"/>
   <File Type="RDS-UTIL" Name="half_adder_utilization_synth.rpt"/>
   <File Type="RDS-UTIL-PB" Name="half_adder_utilization_synth.pb"/>
   <File Type="RDS-DCP" Name="half_adder.dcp"/>
@@ -44,7 +44,9 @@
     </Config>
   </FileSet>
   <Strategy Version="1" Minor="2">
-    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
+      <Desc>Vivado Synthesis Defaults</Desc>
+    </StratHandle>
     <Step Id="synth_design"/>
   </Strategy>
 </GenRun>

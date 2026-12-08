@@ -1,10 +1,10 @@
-#!/bin/sh
+#!/bin/bash
 
 # 
 # Vivado(TM)
 # runme.sh: a Vivado-generated Runs Script for UNIX
 # Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
-# Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+# Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 # 
 
 echo "This script was generated under a different operating system."
@@ -12,9 +12,9 @@ echo "Please update the PATH and LD_LIBRARY_PATH variables below, before executi
 exit
 
 if [ -z "$PATH" ]; then
-  PATH=C:/Xilinx/2025.1/Vitis/bin;C:/Xilinx/2025.1/Vivado/ids_lite/ISE/bin/nt64;C:/Xilinx/2025.1/Vivado/ids_lite/ISE/lib/nt64:C:/Xilinx/2025.1/Vivado/bin
+  PATH=D:/Heavy_Programs/Vivado/2026.1/Vitis/bin;D:/Heavy_Programs/Vivado/2026.1/Vivado/ids_lite/ISE/bin/nt64;D:/Heavy_Programs/Vivado/2026.1/Vivado/ids_lite/ISE/lib/nt64:D:/Heavy_Programs/Vivado/2026.1/Vivado/bin
 else
-  PATH=C:/Xilinx/2025.1/Vitis/bin;C:/Xilinx/2025.1/Vivado/ids_lite/ISE/bin/nt64;C:/Xilinx/2025.1/Vivado/ids_lite/ISE/lib/nt64:C:/Xilinx/2025.1/Vivado/bin:$PATH
+  PATH=D:/Heavy_Programs/Vivado/2026.1/Vitis/bin;D:/Heavy_Programs/Vivado/2026.1/Vivado/ids_lite/ISE/bin/nt64;D:/Heavy_Programs/Vivado/2026.1/Vivado/ids_lite/ISE/lib/nt64:D:/Heavy_Programs/Vivado/2026.1/Vivado/bin:$PATH
 fi
 export PATH
 
@@ -25,7 +25,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/Users/DAVIDROBERTOTAPIACAI/Documents/Embedded_Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.runs/impl_1'
+HD_PWD='C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.runs/impl_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log
@@ -42,7 +42,7 @@ EAStep()
 }
 
 # pre-commands:
-/bin/touch .write_bitstream.begin.rst
+/bin/touch .init_design.begin.rst
 EAStep vivado -log half_adder.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source half_adder.tcl -notrace
 
 

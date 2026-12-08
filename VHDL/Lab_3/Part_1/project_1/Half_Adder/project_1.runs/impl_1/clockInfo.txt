@@ -1,7 +1,7 @@
 -------------------------------------
-| Tool Version : Vivado v.2025.1
-| Date         : Tue Dec  8 12:05:32 2026
-| Host         : S-6J13R04
+| Tool Version : Vivado v.2026.1
+| Date         : Tue Dec  8 21:14:19 2026
+| Host         : DavidLaptop
 | Design       : design_1
 | Device       : xc7s50-csga324-1--
 -------------------------------------

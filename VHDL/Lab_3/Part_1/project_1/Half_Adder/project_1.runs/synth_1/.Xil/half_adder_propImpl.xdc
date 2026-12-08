@@ -1,4 +1,4 @@
-set_property SRC_FILE_INFO {cfile:C:/Users/DAVIDROBERTOTAPIACAI/Documents/Embedded_Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.srcs/constrs_1/imports/Part_1/BOOLEAN_Master_xdc.xdc rfile:../../../project_1.srcs/constrs_1/imports/Part_1/BOOLEAN_Master_xdc.xdc id:1} [current_design]
+set_property SRC_FILE_INFO {cfile:{C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.srcs/constrs_1/imports/Part_1/BOOLEAN_Master_xdc.xdc} rfile:../../../project_1.srcs/constrs_1/imports/Part_1/BOOLEAN_Master_xdc.xdc id:1} [current_design]
 set_property src_info {type:XDC file:1 line:10 export:INPUT save:INPUT read:READ} [current_design]
 set_property -dict {PACKAGE_PIN V2 IOSTANDARD LVCMOS33} [get_ports {A}]
 set_property src_info {type:XDC file:1 line:11 export:INPUT save:INPUT read:READ} [current_design]

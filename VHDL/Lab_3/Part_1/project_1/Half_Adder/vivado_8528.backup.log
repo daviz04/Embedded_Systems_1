@@ -1,0 +1,104 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 06-dec-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec  8 20:54:18 2026
+# Process ID         : 8528
+# Current directory  : C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent7724 C:\Users\david\Documents\Embedded Systems\VHDL\Lab_3\Part_1\project_1\Half_Adder\project_1.xpr
+# Log file           : C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/vivado.log
+# Journal file       : C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder\vivado.jou
+# Running On         : DavidLaptop
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 7 8845HS w/ Radeon 780M Graphics
+# CPU Frequency      : 3793 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16356 MB
+# Swap memory        : 18253 MB
+# Total Virtual      : 34610 MB
+# Available Virtual  : 21642 MB
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.xpr}
+INFO: [Project 1-313] Project file moved from 'C:/Users/DAVIDROBERTOTAPIACAI/Documents/Embedded_Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.gen/sources_1'.
+WARNING: [filemgmt 56-3] IPUserFilesDir: Could not find the directory 'C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.ip_user_files'.
+Scanning sources...
+Finished scanning sources
+WARNING: [Project 1-5713] Board part '' set for the project  is not found. BoardPart property will be unset. Please select board from latest repo build 
+INFO: [Project 1-230] Project 'project_1.xpr' upgraded for this version of Vivado.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Heavy_Programs/Vivado/2026.1/Vivado/data/ip'.
+CRITICAL WARNING: [Project 96-12] Your current selected license is "BASIC". This license doesn't cover the feature Incremental Compile. See the Vivado Licensing page for what features are supported in each tier and how to get the right license based on your requirements.
+open_project: Time (s): cpu = 00:00:30 ; elapsed = 00:00:12 . Memory (MB): peak = 1755.184 ; gain = 108.086
+update_compile_order -fileset sources_1
+reset_run synth_1
+INFO: [Project 1-1160] Copying file C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.runs/synth_1/half_adder.dcp to C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Tue Dec  8 21:02:26 2026] Launched synth_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.runs/synth_1/runme.log
+[Tue Dec  8 21:02:26 2026] Launched impl_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.runs/impl_1/runme.log
+set_property AUTO_INCREMENTAL_CHECKPOINT 0 [get_runs synth_1]
+INFO: [Vivado 12-7078] The incremental_compile property on the run reflects the DCP used to generate the current run results. If you do not want to use "C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.srcs/utils_1/imports/synth_1/half_adder.dcp" for future runs, please clear the incremental_compile DCP run property.
+set_property AUTO_INCREMENTAL_CHECKPOINT 0 [get_runs impl_1]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Tue Dec  8 21:07:43 2026] Launched synth_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.runs/synth_1/runme.log
+[Tue Dec  8 21:07:43 2026] Launched impl_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.runs/impl_1/runme.log
+set_property AUTO_INCREMENTAL_CHECKPOINT 0 [get_runs synth_1]
+set_property INCREMENTAL_CHECKPOINT "" [get_runs synth_1]
+set_property WRITE_INCREMENTAL_SYNTH_CHECKPOINT 0 [get_runs synth_1]
+set_property AUTO_INCREMENTAL_CHECKPOINT 0 [get_runs impl_1]
+set_property INCREMENTAL_CHECKPOINT "" [get_runs impl_1]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Tue Dec  8 21:11:58 2026] Launched synth_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.runs/synth_1/runme.log
+[Tue Dec  8 21:11:58 2026] Launched impl_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2026.1
+  **** Build date : May 29 2026 at 14:55:19
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx cs_server v2026.1
+  **** Build Info : #60 | 2026-06-15 19:15 UTC | a9691a9
+    ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:02 ; elapsed = 00:00:10 . Memory (MB): peak = 2696.719 ; gain = 0.000
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/8872382500DAA
+set_property PROGRAM.FILE {C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.runs/impl_1/half_adder.bit} [get_hw_devices xc7s50_0]
+current_hw_device [get_hw_devices xc7s50_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7s50_0] 0]
+INFO: [Labtools 27-1434] Device xc7s50 (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7s50_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7s50_0]
+set_property PROGRAM.FILE {C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_1/project_1/Half_Adder/project_1.runs/impl_1/half_adder.bit} [get_hw_devices xc7s50_0]
+program_hw_devices [get_hw_devices xc7s50_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7s50_0] 0]
+INFO: [Labtools 27-1434] Device xc7s50 (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  8 21:16:11 2026...
