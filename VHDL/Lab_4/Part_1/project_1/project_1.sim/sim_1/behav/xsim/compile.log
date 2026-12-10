@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/david/Documents/Embedded Systems/VHDL/Lab_4/Part_1/project_1/project_1.srcs/sources_1/new/Logic_Circuit.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Logic_Circuit'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/david/Documents/Embedded Systems/VHDL/Lab_4/Part_1/project_1/project_1.srcs/sim_1/new/Logic_Circuit_Sim.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Logic_Circuit_Sim'

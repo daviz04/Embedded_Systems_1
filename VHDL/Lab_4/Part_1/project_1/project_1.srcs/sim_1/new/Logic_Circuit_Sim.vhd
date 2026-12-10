@@ -59,6 +59,19 @@ begin
                     H => TH);
     tbench: process
     begin
-        
-
+    -- Place the stimulus for every possible combination
+    TA <= '0';
+    TB <= '0';
+    wait for 200ns;
+    TA <= '0';
+    TB <= '1';
+    wait for 200ns;
+    TA <= '1';
+    TB <= '0';
+    wait for 200ns;
+    TA <= '1';
+    TB <= '1';
+    
+    wait;   
+end process;
 end Behav_Sim;
