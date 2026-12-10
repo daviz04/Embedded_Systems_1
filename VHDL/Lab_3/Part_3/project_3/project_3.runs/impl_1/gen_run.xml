@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7s50csga324-1" LaunchTime="1796913474">
+  <File Type="ROUTE-BLACKBOX-DCP" Name="Components_Final_routed_bb.dcp"/>
+  <File Type="OPT-UTIL" Name="Components_Final_utilization_opted.rpt"/>
+  <File Type="ROUTE-PWR" Name="Components_Final_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="Components_Final.tcl"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="Components_Final_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="Components_Final_timing_summary_init.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="Components_Final_power_summary_routed.pb"/>
+  <File Type="OPT-RQA-PB" Name="Components_Final_rqa_opted.pb"/>
+  <File Type="REPORTS-TCL" Name="Components_Final_reports.tcl"/>
+  <File Type="ROUTE-TIMING-PB" Name="Components_Final_timing_summary_routed.pb"/>
+  <File Type="OPT-UTIL-PB" Name="Components_Final_utilization_opted.pb"/>
+  <File Type="OPT-DCP" Name="Components_Final_opt.dcp"/>
+  <File Type="OPT-DRC" Name="Components_Final_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="Components_Final.hwdef"/>
+  <File Type="OPT-TIMING" Name="Components_Final_timing_summary_opted.rpt"/>
+  <File Type="PWROPT-DCP" Name="Components_Final_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="Components_Final_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="Components_Final_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="Components_Final_placed.dcp"/>
+  <File Type="PLACE-IO" Name="Components_Final_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="Components_Final_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="Components_Final_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="Components_Final_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="Components_Final_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="Components_Final_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="Components_Final_incremental_reuse_pre_placed.rpt"/>
+  <File Type="BG-BIN" Name="Components_Final.bin"/>
+  <File Type="PLACE-TIMING" Name="Components_Final_timing_summary_placed.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="Components_Final_power_routed.rpx"/>
+  <File Type="PLACE-RQA-PB" Name="Components_Final_rqa_placed.pb"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="Components_Final_postplace_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="Components_Final_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="Components_Final_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="Components_Final_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-TIMING" Name="Components_Final_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-UTIL" Name="Components_Final_utilization_routed.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="Components_Final_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="Components_Final_routed.dcp"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="Components_Final_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-UTIL-PB" Name="Components_Final_utilization_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="Components_Final_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="Components_Final_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="Components_Final_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="Components_Final_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="Components_Final_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="Components_Final_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-RQS-PB" Name="Components_Final_rqs_routed.pb"/>
+  <File Type="ROUTE-STATUS" Name="Components_Final_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="Components_Final_route_status.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="Components_Final_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="Components_Final_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="Components_Final_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="Components_Final_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="Components_Final_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="Components_Final_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="Components_Final_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="Components_Final_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="Components_Final_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="Components_Final_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="Components_Final_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="Components_Final_bus_skew_postroute_physopted.rpt"/>
+  <File Type="BG-BIT" Name="Components_Final.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="Components_Final_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="Components_Final_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BITSTR-MSK" Name="Components_Final.msk"/>
+  <File Type="BITSTR-RBT" Name="Components_Final.rbt"/>
+  <File Type="BITSTR-NKY" Name="Components_Final.nky"/>
+  <File Type="BITSTR-BMM" Name="Components_Final_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="Components_Final.mmi"/>
+  <File Type="PDI-FILE" Name="Components_Final.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="Components_Final_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="Components_Final_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="Components_Final.rcfi"/>
+  <File Type="CFI_FILE" Name="Components_Final.cfi"/>
+  <File Type="RNPI_FILE" Name="Components_Final.rnpi"/>
+  <File Type="RCDO-FILE" Name="Components_Final.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="Components_Final_markers.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="Components_Final_markers.rcdo"/>
+  <File Type="BOOT_RNPI_FILE" Name="Components_Final_boot.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="Components_Final_boot_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="Components_Final_pld.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="Components_Final_pld_markers.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="Components_Final_pld_mask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="Components_Final_pld_shutdown.rnpi"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="Components_Final_pld_unmask.rnpi"/>
+  <File Type="PL-RCDO-FILE" Name="Components_Final_pld.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="Components_Final_pld_clear.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="Components_Final_pld_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="Components_Final_pld_mask.rcdo"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="Components_Final_pld_unmask_markers.rcdo"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="Components_Final_pld_unmask.rcdo"/>
+  <File Type="NPI_FILE" Name="Components_Final.npi"/>
+  <File Type="RBD_FILE" Name="Components_Final.rbd"/>
+  <File Type="MMI-FILE" Name="Components_Final.mmi"/>
+  <File Type="BIF-FILE" Name="Components_Final.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="Components_Final_boot.bif"/>
+  <File Type="PL-BIF-FILE" Name="Components_Final_pld.bif"/>
+  <File Type="LTX-FILE" Name="Components_Final.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="Components_Final_boot.ltx"/>
+  <File Type="PL-LTX-FILE" Name="Components_Final_pld.ltx"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="Components_Final.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="Components_Final.sysdef"/>
+  <File Type="BG-BGN" Name="Components_Final.bgn"/>
+  <File Type="BG-DRC" Name="Components_Final.drc"/>
+  <File Type="RDI-RDI" Name="Components_Final.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="ROUTE-RQS" Name="Components_Final_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="Components_Final_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/Lab_1/Part_3/project_1/project_1.srcs/sources_1/new/Segment.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Lab_1/Part_3/project_1/project_1.srcs/sources_1/new/Segment.vhd"/>
+        <Attr Name="ImportTime" Val="1796126250"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/Lab_3/Part_2/project_2/project_2.srcs/sources_1/new/number_generator_circuit.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Part_2/project_2/project_2.srcs/sources_1/new/number_generator_circuit.vhd"/>
+        <Attr Name="ImportTime" Val="1796910461"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/Components_Final.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="Components_Final"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/Part_3/BOOLEAN_Master_xdc.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../BOOLEAN_Master_xdc.xdc"/>
+        <Attr Name="ImportTime" Val="1796910461"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
+      <Desc>Default settings for Implementation.</Desc>
+    </StratHandle>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

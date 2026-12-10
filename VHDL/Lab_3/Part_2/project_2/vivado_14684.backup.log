@@ -1,0 +1,183 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 06-dec-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec  8 23:02:36 2026
+# Process ID         : 14684
+# Current directory  : C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent15396 C:\Users\david\Documents\Embedded Systems\VHDL\Lab_3\Part_2\project_2\project_2.xpr
+# Log file           : C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/vivado.log
+# Journal file       : C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2\vivado.jou
+# Running On         : DavidLaptop
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 7 8845HS w/ Radeon 780M Graphics
+# CPU Frequency      : 3793 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16356 MB
+# Swap memory        : 18253 MB
+# Total Virtual      : 34610 MB
+# Available Virtual  : 21609 MB
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.xpr}
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+WARNING: [Project 1-5713] Board part '' set for the project  is not found. BoardPart property will be unset. Please select board from latest repo build 
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Heavy_Programs/Vivado/2026.1/Vivado/data/ip'.
+open_project: Time (s): cpu = 00:00:20 ; elapsed = 00:00:12 . Memory (MB): peak = 1700.383 ; gain = 291.383
+update_compile_order -fileset sources_1
+set_property target_language VHDL [current_project]
+file mkdir C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.srcs/sources_1/new
+file mkdir C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.srcs/sources_1/new
+file mkdir C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.srcs/sources_1/new
+file mkdir C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.srcs/sources_1/new
+file mkdir C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.srcs/sources_1/new
+file mkdir C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.srcs/sources_1/new
+file mkdir {C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.srcs/sources_1/new}
+close [ open {C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.srcs/sources_1/new/number_generator_circuit.vhd} w ]
+add_files {{C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.srcs/sources_1/new/number_generator_circuit.vhd}}
+update_compile_order -fileset sources_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Tue Dec  8 23:45:30 2026] Launched synth_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/synth_1/runme.log
+[Tue Dec  8 23:45:30 2026] Launched impl_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/impl_1/runme.log
+set_property top number_generator_circuit [current_fileset]
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Tue Dec  8 23:58:41 2026] Launched synth_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/synth_1/runme.log
+[Tue Dec  8 23:58:41 2026] Launched impl_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/impl_1/runme.log
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Wed Dec  9 00:42:15 2026] Launched synth_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/synth_1/runme.log
+[Wed Dec  9 00:42:15 2026] Launched impl_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/impl_1/runme.log
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Wed Dec  9 00:44:44 2026] Launched synth_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/synth_1/runme.log
+[Wed Dec  9 00:44:44 2026] Launched impl_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/impl_1/runme.log
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Wed Dec  9 00:48:57 2026] Launched synth_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/synth_1/runme.log
+[Wed Dec  9 00:48:57 2026] Launched impl_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2026.1
+  **** Build date : May 29 2026 at 14:55:19
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx cs_server v2026.1
+  **** Build Info : #60 | 2026-06-15 19:15 UTC | a9691a9
+    ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:00 ; elapsed = 00:00:07 . Memory (MB): peak = 2277.711 ; gain = 0.000
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/8872382500DAA
+set_property PROGRAM.FILE {C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/impl_1/number_generator_circuit.bit} [get_hw_devices xc7s50_0]
+current_hw_device [get_hw_devices xc7s50_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7s50_0] 0]
+INFO: [Labtools 27-1434] Device xc7s50 (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7s50_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7s50_0]
+set_property PROGRAM.FILE {C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/impl_1/number_generator_circuit.bit} [get_hw_devices xc7s50_0]
+program_hw_devices [get_hw_devices xc7s50_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7s50_0] 0]
+INFO: [Labtools 27-1434] Device xc7s50 (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/8872382500DAA
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx cs_server v2026.1
+  **** Build Info : #60 | 2026-06-15 19:15 UTC | a9691a9
+    ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+
+
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/8872382500DAA
+set_property PROGRAM.FILE {C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/impl_1/number_generator_circuit.bit} [get_hw_devices xc7s50_0]
+current_hw_device [get_hw_devices xc7s50_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7s50_0] 0]
+INFO: [Labtools 27-1434] Device xc7s50 (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7s50_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7s50_0]
+set_property PROGRAM.FILE {C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/impl_1/number_generator_circuit.bit} [get_hw_devices xc7s50_0]
+program_hw_devices [get_hw_devices xc7s50_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7s50_0] 0]
+INFO: [Labtools 27-1434] Device xc7s50 (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/8872382500DAA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/8872382500DAA
+INFO: [Labtools 27-1434] Device xc7s50 (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+set_property PROBES.FILE {} [get_hw_devices xc7s50_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7s50_0]
+set_property PROGRAM.FILE {C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/impl_1/number_generator_circuit.bit} [get_hw_devices xc7s50_0]
+program_hw_devices [get_hw_devices xc7s50_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7s50_0] 0]
+INFO: [Labtools 27-1434] Device xc7s50 (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/8872382500DAA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/8872382500DAA
+INFO: [Labtools 27-1434] Device xc7s50 (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Wed Dec  9 01:01:56 2026] Launched synth_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/synth_1/runme.log
+[Wed Dec  9 01:01:56 2026] Launched impl_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/impl_1/runme.log
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Wed Dec  9 01:08:45 2026] Launched synth_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/synth_1/runme.log
+[Wed Dec  9 01:08:45 2026] Launched impl_1...
+Run output will be captured here: C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7s50_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7s50_0]
+set_property PROGRAM.FILE {C:/Users/david/Documents/Embedded Systems/VHDL/Lab_3/Part_2/project_2/project_2.runs/impl_1/number_generator_circuit.bit} [get_hw_devices xc7s50_0]
+program_hw_devices [get_hw_devices xc7s50_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7s50_0] 0]
+INFO: [Labtools 27-1434] Device xc7s50 (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  9 01:12:22 2026...
