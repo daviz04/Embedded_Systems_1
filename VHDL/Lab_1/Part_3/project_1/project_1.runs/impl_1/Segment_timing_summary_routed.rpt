@@ -1,8 +1,8 @@
-Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
-| Date         : Tue Dec  1 12:34:04 2026
-| Host         : S-6J13R04 running 64-bit major release  (build 9200)
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Sun Dec 13 20:54:26 2026
+| Host         : DavidLaptop running 64-bit major release  (build 9200)
 | Command      : report_timing_summary -max_paths 10 -routable_nets -report_unconstrained -file Segment_timing_summary_routed.rpt -pb Segment_timing_summary_routed.pb -rpx Segment_timing_summary_routed.rpx -warn_on_violation
 | Design       : Segment
 | Device       : 7s50-csga324
@@ -226,7 +226,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    V2                                                0.000     0.000 r  X[0] (IN)
+    V2                                                0.000     0.000 r  X[0]
                          net (fo=0)                   0.000     0.000    X[0]
     V2                   IBUF (Prop_ibuf_I_O)         1.461     1.461 r  X_IBUF[0]_inst/O
                          net (fo=7, routed)           3.140     4.601    X_IBUF[0]
@@ -234,7 +234,7 @@ Slack:                    inf
                          net (fo=1, routed)           1.865     6.618    Y_OBUF[0]
     B5                   OBUF (Prop_obuf_I_O)         3.722    10.340 r  Y_OBUF[0]_inst/O
                          net (fo=0)                   0.000    10.340    Y[0]
-    B5                                                                r  Y[0] (OUT)
+    B5                                                                r  Y[0]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -249,7 +249,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    V2                                                0.000     0.000 r  X[0] (IN)
+    V2                                                0.000     0.000 r  X[0]
                          net (fo=0)                   0.000     0.000    X[0]
     V2                   IBUF (Prop_ibuf_I_O)         1.461     1.461 r  X_IBUF[0]_inst/O
                          net (fo=7, routed)           3.139     4.600    X_IBUF[0]
@@ -257,7 +257,7 @@ Slack:                    inf
                          net (fo=1, routed)           1.830     6.581    Y_OBUF[3]
     B7                   OBUF (Prop_obuf_I_O)         3.748    10.329 r  Y_OBUF[3]_inst/O
                          net (fo=0)                   0.000    10.329    Y[3]
-    B7                                                                r  Y[3] (OUT)
+    B7                                                                r  Y[3]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -272,7 +272,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    U2                                                0.000     0.000 r  X[1] (IN)
+    U2                                                0.000     0.000 r  X[1]
                          net (fo=0)                   0.000     0.000    X[1]
     U2                   IBUF (Prop_ibuf_I_O)         1.454     1.454 r  X_IBUF[1]_inst/O
                          net (fo=7, routed)           3.114     4.568    X_IBUF[1]
@@ -280,7 +280,7 @@ Slack:                    inf
                          net (fo=1, routed)           1.886     6.608    Y_OBUF[5]
     C5                   OBUF (Prop_obuf_I_O)         3.721    10.329 r  Y_OBUF[5]_inst/O
                          net (fo=0)                   0.000    10.329    Y[5]
-    C5                                                                r  Y[5] (OUT)
+    C5                                                                r  Y[5]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -295,7 +295,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    V2                                                0.000     0.000 r  X[0] (IN)
+    V2                                                0.000     0.000 r  X[0]
                          net (fo=0)                   0.000     0.000    X[0]
     V2                   IBUF (Prop_ibuf_I_O)         1.461     1.461 r  X_IBUF[0]_inst/O
                          net (fo=7, routed)           3.139     4.600    X_IBUF[0]
@@ -303,7 +303,7 @@ Slack:                    inf
                          net (fo=1, routed)           1.864     6.588    Y_OBUF[2]
     A7                   OBUF (Prop_obuf_I_O)         3.535    10.122 r  Y_OBUF[2]_inst/O
                          net (fo=0)                   0.000    10.122    Y[2]
-    A7                                                                r  Y[2] (OUT)
+    A7                                                                r  Y[2]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -318,7 +318,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    U2                                                0.000     0.000 r  X[1] (IN)
+    U2                                                0.000     0.000 r  X[1]
                          net (fo=0)                   0.000     0.000    X[1]
     U2                   IBUF (Prop_ibuf_I_O)         1.454     1.454 r  X_IBUF[1]_inst/O
                          net (fo=7, routed)           3.114     4.568    X_IBUF[1]
@@ -326,7 +326,7 @@ Slack:                    inf
                          net (fo=1, routed)           1.874     6.566    Y_OBUF[4]
     A5                   OBUF (Prop_obuf_I_O)         3.543    10.109 r  Y_OBUF[4]_inst/O
                          net (fo=0)                   0.000    10.109    Y[4]
-    A5                                                                r  Y[4] (OUT)
+    A5                                                                r  Y[4]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -341,7 +341,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    V2                                                0.000     0.000 r  X[0] (IN)
+    V2                                                0.000     0.000 r  X[0]
                          net (fo=0)                   0.000     0.000    X[0]
     V2                   IBUF (Prop_ibuf_I_O)         1.461     1.461 r  X_IBUF[0]_inst/O
                          net (fo=7, routed)           3.140     4.601    X_IBUF[0]
@@ -349,7 +349,7 @@ Slack:                    inf
                          net (fo=1, routed)           1.664     6.389    Y_OBUF[1]
     D6                   OBUF (Prop_obuf_I_O)         3.515     9.904 r  Y_OBUF[1]_inst/O
                          net (fo=0)                   0.000     9.904    Y[1]
-    D6                                                                r  Y[1] (OUT)
+    D6                                                                r  Y[1]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -364,7 +364,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    V2                                                0.000     0.000 r  X[0] (IN)
+    V2                                                0.000     0.000 r  X[0]
                          net (fo=0)                   0.000     0.000    X[0]
     V2                   IBUF (Prop_ibuf_I_O)         1.461     1.461 r  X_IBUF[0]_inst/O
                          net (fo=7, routed)           2.828     4.288    X_IBUF[0]
@@ -372,7 +372,7 @@ Slack:                    inf
                          net (fo=1, routed)           1.853     6.265    Y_OBUF[6]
     D7                   OBUF (Prop_obuf_I_O)         3.526     9.791 r  Y_OBUF[6]_inst/O
                          net (fo=0)                   0.000     9.791    Y[6]
-    D7                                                                r  Y[6] (OUT)
+    D7                                                                r  Y[6]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -387,7 +387,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    J1                                                0.000     0.000 f  DSI[3] (IN)
+    J1                                                0.000     0.000 f  DSI[3]
                          net (fo=0)                   0.000     0.000    DSI[3]
     J1                   IBUF (Prop_ibuf_I_O)         1.462     1.462 f  DSI_IBUF[3]_inst/O
                          net (fo=1, routed)           2.207     3.669    DSI_IBUF[3]
@@ -395,7 +395,7 @@ Slack:                    inf
                          net (fo=1, routed)           2.453     6.246    DSO_OBUF[3]
     A8                   OBUF (Prop_obuf_I_O)         3.534     9.780 r  DSO_OBUF[3]_inst/O
                          net (fo=0)                   0.000     9.780    DSO[3]
-    A8                                                                r  DSO[3] (OUT)
+    A8                                                                r  DSO[3]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -410,7 +410,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    J5                                                0.000     0.000 f  DSI[1] (IN)
+    J5                                                0.000     0.000 f  DSI[1]
                          net (fo=0)                   0.000     0.000    DSI[1]
     J5                   IBUF (Prop_ibuf_I_O)         1.443     1.443 f  DSI_IBUF[1]_inst/O
                          net (fo=1, routed)           1.956     3.399    DSI_IBUF[1]
@@ -418,7 +418,7 @@ Slack:                    inf
                          net (fo=1, routed)           2.135     5.658    DSO_OBUF[1]
     C4                   OBUF (Prop_obuf_I_O)         3.524     9.182 r  DSO_OBUF[1]_inst/O
                          net (fo=0)                   0.000     9.182    DSO[1]
-    C4                                                                r  DSO[1] (OUT)
+    C4                                                                r  DSO[1]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -433,7 +433,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    H2                                                0.000     0.000 f  DSI[2] (IN)
+    H2                                                0.000     0.000 f  DSI[2]
                          net (fo=0)                   0.000     0.000    DSI[2]
     H2                   IBUF (Prop_ibuf_I_O)         1.457     1.457 f  DSI_IBUF[2]_inst/O
                          net (fo=1, routed)           1.716     3.173    DSI_IBUF[2]
@@ -441,7 +441,7 @@ Slack:                    inf
                          net (fo=1, routed)           2.247     5.544    DSO_OBUF[2]
     C7                   OBUF (Prop_obuf_I_O)         3.527     9.072 r  DSO_OBUF[2]_inst/O
                          net (fo=0)                   0.000     9.072    DSO[2]
-    C7                                                                r  DSO[2] (OUT)
+    C7                                                                r  DSO[2]
   -------------------------------------------------------------------    -------------------
 
 
@@ -462,7 +462,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    J2                                                0.000     0.000 f  DSI[0] (IN)
+    J2                                                0.000     0.000 f  DSI[0]
                          net (fo=0)                   0.000     0.000    DSI[0]
     J2                   IBUF (Prop_ibuf_I_O)         0.225     0.225 f  DSI_IBUF[0]_inst/O
                          net (fo=1, routed)           0.616     0.840    DSI_IBUF[0]
@@ -470,7 +470,7 @@ Slack:                    inf
                          net (fo=1, routed)           0.637     1.522    DSO_OBUF[0]
     D5                   OBUF (Prop_obuf_I_O)         1.220     2.742 r  DSO_OBUF[0]_inst/O
                          net (fo=0)                   0.000     2.742    DSO[0]
-    D5                                                                r  DSO[0] (OUT)
+    D5                                                                r  DSO[0]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -485,7 +485,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    H2                                                0.000     0.000 f  DSI[2] (IN)
+    H2                                                0.000     0.000 f  DSI[2]
                          net (fo=0)                   0.000     0.000    DSI[2]
     H2                   IBUF (Prop_ibuf_I_O)         0.225     0.225 f  DSI_IBUF[2]_inst/O
                          net (fo=1, routed)           0.698     0.923    DSI_IBUF[2]
@@ -493,7 +493,7 @@ Slack:                    inf
                          net (fo=1, routed)           0.583     1.551    DSO_OBUF[2]
     C7                   OBUF (Prop_obuf_I_O)         1.228     2.780 r  DSO_OBUF[2]_inst/O
                          net (fo=0)                   0.000     2.780    DSO[2]
-    C7                                                                r  DSO[2] (OUT)
+    C7                                                                r  DSO[2]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -508,7 +508,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    J5                                                0.000     0.000 f  DSI[1] (IN)
+    J5                                                0.000     0.000 f  DSI[1]
                          net (fo=0)                   0.000     0.000    DSI[1]
     J5                   IBUF (Prop_ibuf_I_O)         0.211     0.211 f  DSI_IBUF[1]_inst/O
                          net (fo=1, routed)           0.751     0.962    DSI_IBUF[1]
@@ -516,7 +516,7 @@ Slack:                    inf
                          net (fo=1, routed)           0.553     1.560    DSO_OBUF[1]
     C4                   OBUF (Prop_obuf_I_O)         1.225     2.785 r  DSO_OBUF[1]_inst/O
                          net (fo=0)                   0.000     2.785    DSO[1]
-    C4                                                                r  DSO[1] (OUT)
+    C4                                                                r  DSO[1]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -531,7 +531,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    U1                                                0.000     0.000 r  X[2] (IN)
+    U1                                                0.000     0.000 r  X[2]
                          net (fo=0)                   0.000     0.000    X[2]
     U1                   IBUF (Prop_ibuf_I_O)         0.221     0.221 r  X_IBUF[2]_inst/O
                          net (fo=7, routed)           1.053     1.274    X_IBUF[2]
@@ -539,7 +539,7 @@ Slack:                    inf
                          net (fo=1, routed)           0.331     1.651    Y_OBUF[1]
     D6                   OBUF (Prop_obuf_I_O)         1.216     2.866 r  Y_OBUF[1]_inst/O
                          net (fo=0)                   0.000     2.866    Y[1]
-    D6                                                                r  Y[1] (OUT)
+    D6                                                                r  Y[1]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -554,7 +554,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    T2                                                0.000     0.000 r  X[3] (IN)
+    T2                                                0.000     0.000 r  X[3]
                          net (fo=0)                   0.000     0.000    X[3]
     T2                   IBUF (Prop_ibuf_I_O)         0.214     0.214 r  X_IBUF[3]_inst/O
                          net (fo=7, routed)           1.008     1.222    X_IBUF[3]
@@ -562,7 +562,7 @@ Slack:                    inf
                          net (fo=1, routed)           0.408     1.675    Y_OBUF[6]
     D7                   OBUF (Prop_obuf_I_O)         1.227     2.901 r  Y_OBUF[6]_inst/O
                          net (fo=0)                   0.000     2.901    Y[6]
-    D7                                                                r  Y[6] (OUT)
+    D7                                                                r  Y[6]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -577,7 +577,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    T2                                                0.000     0.000 r  X[3] (IN)
+    T2                                                0.000     0.000 r  X[3]
                          net (fo=0)                   0.000     0.000    X[3]
     T2                   IBUF (Prop_ibuf_I_O)         0.214     0.214 r  X_IBUF[3]_inst/O
                          net (fo=7, routed)           1.007     1.221    X_IBUF[3]
@@ -585,7 +585,7 @@ Slack:                    inf
                          net (fo=1, routed)           0.407     1.673    Y_OBUF[4]
     A5                   OBUF (Prop_obuf_I_O)         1.244     2.916 r  Y_OBUF[4]_inst/O
                          net (fo=0)                   0.000     2.916    Y[4]
-    A5                                                                r  Y[4] (OUT)
+    A5                                                                r  Y[4]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -600,7 +600,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    T2                                                0.000     0.000 r  X[3] (IN)
+    T2                                                0.000     0.000 r  X[3]
                          net (fo=0)                   0.000     0.000    X[3]
     T2                   IBUF (Prop_ibuf_I_O)         0.214     0.214 r  X_IBUF[3]_inst/O
                          net (fo=7, routed)           1.007     1.221    X_IBUF[3]
@@ -608,7 +608,7 @@ Slack:                    inf
                          net (fo=1, routed)           0.427     1.693    Y_OBUF[5]
     C5                   OBUF (Prop_obuf_I_O)         1.284     2.977 r  Y_OBUF[5]_inst/O
                          net (fo=0)                   0.000     2.977    Y[5]
-    C5                                                                r  Y[5] (OUT)
+    C5                                                                r  Y[5]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -623,7 +623,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    U1                                                0.000     0.000 r  X[2] (IN)
+    U1                                                0.000     0.000 r  X[2]
                          net (fo=0)                   0.000     0.000    X[2]
     U1                   IBUF (Prop_ibuf_I_O)         0.221     0.221 r  X_IBUF[2]_inst/O
                          net (fo=7, routed)           1.055     1.276    X_IBUF[2]
@@ -631,7 +631,7 @@ Slack:                    inf
                          net (fo=1, routed)           0.424     1.745    Y_OBUF[2]
     A7                   OBUF (Prop_obuf_I_O)         1.236     2.981 r  Y_OBUF[2]_inst/O
                          net (fo=0)                   0.000     2.981    Y[2]
-    A7                                                                r  Y[2] (OUT)
+    A7                                                                r  Y[2]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -646,7 +646,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    U1                                                0.000     0.000 r  X[2] (IN)
+    U1                                                0.000     0.000 r  X[2]
                          net (fo=0)                   0.000     0.000    X[2]
     U1                   IBUF (Prop_ibuf_I_O)         0.221     0.221 r  X_IBUF[2]_inst/O
                          net (fo=7, routed)           1.053     1.274    X_IBUF[2]
@@ -654,7 +654,7 @@ Slack:                    inf
                          net (fo=1, routed)           0.420     1.737    Y_OBUF[0]
     B5                   OBUF (Prop_obuf_I_O)         1.283     3.019 r  Y_OBUF[0]_inst/O
                          net (fo=0)                   0.000     3.019    Y[0]
-    B5                                                                r  Y[0] (OUT)
+    B5                                                                r  Y[0]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -669,7 +669,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    U1                                                0.000     0.000 r  X[2] (IN)
+    U1                                                0.000     0.000 r  X[2]
                          net (fo=0)                   0.000     0.000    X[2]
     U1                   IBUF (Prop_ibuf_I_O)         0.221     0.221 r  X_IBUF[2]_inst/O
                          net (fo=7, routed)           1.055     1.276    X_IBUF[2]
@@ -677,7 +677,7 @@ Slack:                    inf
                          net (fo=1, routed)           0.415     1.734    Y_OBUF[3]
     B7                   OBUF (Prop_obuf_I_O)         1.308     3.042 r  Y_OBUF[3]_inst/O
                          net (fo=0)                   0.000     3.042    Y[3]
-    B7                                                                r  Y[3] (OUT)
+    B7                                                                r  Y[3]
   -------------------------------------------------------------------    -------------------
 
 

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="impl_1" LaunchPart="xc7s50csga324-1" LaunchTime="1796128401">
+<GenRun Id="impl_1" LaunchPart="xc7s50csga324-1" LaunchTime="1797195177">
   <File Type="PA-TCL" Name="Segment.tcl"/>
   <File Type="REPORTS-TCL" Name="Segment_reports.tcl"/>
   <File Type="INIT-TIMING" Name="Segment_timing_summary_init.rpt"/>
@@ -62,7 +62,11 @@
   <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="Segment_bus_skew_postroute_physopted.rpt"/>
   <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="Segment_bus_skew_postroute_physopted.pb"/>
   <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="Segment_bus_skew_postroute_physopted.rpx"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="Segment.nts"/>
+  <File Type="NOC_SOLUTION_FILE" Name="Segment.ncr"/>
   <File Type="BG-BIT" Name="Segment.bit"/>
+  <File Type="BG-XML" Name="Segment.xml"/>
+  <File Type="BG-WRITE-BITSTREAM-XML" Name="write_bitstream.xml"/>
   <File Type="BG-BIN" Name="Segment.bin"/>
   <File Type="BITSTR-MSK" Name="Segment.msk"/>
   <File Type="BITSTR-RBT" Name="Segment.rbt"/>
@@ -141,14 +145,6 @@
   </FileSet>
   <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
     <Filter Type="Utils"/>
-    <File Path="$PSRCDIR/utils_1/imports/synth_1/Segment.dcp">
-      <FileInfo>
-        <Attr Name="UsedIn" Val="synthesis"/>
-        <Attr Name="UsedIn" Val="implementation"/>
-        <Attr Name="UsedInSteps" Val="synth_1"/>
-        <Attr Name="AutoDcp" Val="1"/>
-      </FileInfo>
-    </File>
     <Config>
       <Option Name="TopAutoSet" Val="TRUE"/>
     </Config>
