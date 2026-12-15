@@ -1,8 +1,8 @@
-Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
-| Date         : Thu Dec  3 15:27:44 2026
-| Host         : S-6J13R04 running 64-bit major release  (build 9200)
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Tue Dec 15 20:32:23 2026
+| Host         : DavidLaptop running 64-bit major release  (build 9200)
 | Command      : report_timing_summary -max_paths 10 -routable_nets -report_unconstrained -file Shift_Register_timing_summary_routed.rpt -pb Shift_Register_timing_summary_routed.pb -rpx Shift_Register_timing_summary_routed.rpx -warn_on_violation
 | Design       : Shift_Register
 | Device       : 7s50-csga324
@@ -247,8 +247,8 @@ Slack (MET) :             7.343ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    CLOCK_IBUF
@@ -282,22 +282,22 @@ Slack (MET) :             7.343ns  (required time - arrival time)
     SLICE_X65Y70         FDRE                                         r  mycount_reg[25]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  CLOCK (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  CLOCK
                          net (fo=0)                   0.000    10.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.495    14.842    CLOCK_IBUF_BUFG
     SLICE_X65Y70         FDRE                                         r  mycount_reg[25]/C
-                         clock pessimism              0.272    15.114    
-                         clock uncertainty           -0.035    15.079    
+                         clock pessimism              0.272    15.114    <hidden>
+                         clock uncertainty           -0.035    15.079    <hidden>
     SLICE_X65Y70         FDRE (Setup_fdre_C_D)        0.062    15.141    mycount_reg[25]
   -------------------------------------------------------------------
-                         required time                         15.141    
-                         arrival time                          -7.797    
+                         required time                         15.141    <hidden>
+                         arrival time                          -7.797    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.343    
+                         slack                                  7.343    <hidden>
 
 Slack (MET) :             7.438ns  (required time - arrival time)
   Source:                 mycount_reg[1]/C
@@ -321,8 +321,8 @@ Slack (MET) :             7.438ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    CLOCK_IBUF
@@ -356,22 +356,22 @@ Slack (MET) :             7.438ns  (required time - arrival time)
     SLICE_X65Y70         FDRE                                         r  mycount_reg[26]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  CLOCK (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  CLOCK
                          net (fo=0)                   0.000    10.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.495    14.842    CLOCK_IBUF_BUFG
     SLICE_X65Y70         FDRE                                         r  mycount_reg[26]/C
-                         clock pessimism              0.272    15.114    
-                         clock uncertainty           -0.035    15.079    
+                         clock pessimism              0.272    15.114    <hidden>
+                         clock uncertainty           -0.035    15.079    <hidden>
     SLICE_X65Y70         FDRE (Setup_fdre_C_D)        0.062    15.141    mycount_reg[26]
   -------------------------------------------------------------------
-                         required time                         15.141    
-                         arrival time                          -7.702    
+                         required time                         15.141    <hidden>
+                         arrival time                          -7.702    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.438    
+                         slack                                  7.438    <hidden>
 
 Slack (MET) :             7.454ns  (required time - arrival time)
   Source:                 mycount_reg[1]/C
@@ -395,8 +395,8 @@ Slack (MET) :             7.454ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    CLOCK_IBUF
@@ -430,22 +430,22 @@ Slack (MET) :             7.454ns  (required time - arrival time)
     SLICE_X65Y70         FDRE                                         r  mycount_reg[24]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  CLOCK (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  CLOCK
                          net (fo=0)                   0.000    10.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.495    14.842    CLOCK_IBUF_BUFG
     SLICE_X65Y70         FDRE                                         r  mycount_reg[24]/C
-                         clock pessimism              0.272    15.114    
-                         clock uncertainty           -0.035    15.079    
+                         clock pessimism              0.272    15.114    <hidden>
+                         clock uncertainty           -0.035    15.079    <hidden>
     SLICE_X65Y70         FDRE (Setup_fdre_C_D)        0.062    15.141    mycount_reg[24]
   -------------------------------------------------------------------
-                         required time                         15.141    
-                         arrival time                          -7.686    
+                         required time                         15.141    <hidden>
+                         arrival time                          -7.686    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.454    
+                         slack                                  7.454    <hidden>
 
 Slack (MET) :             7.457ns  (required time - arrival time)
   Source:                 mycount_reg[1]/C
@@ -469,8 +469,8 @@ Slack (MET) :             7.457ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    CLOCK_IBUF
@@ -501,22 +501,22 @@ Slack (MET) :             7.457ns  (required time - arrival time)
     SLICE_X65Y69         FDRE                                         r  mycount_reg[21]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  CLOCK (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  CLOCK
                          net (fo=0)                   0.000    10.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.495    14.842    CLOCK_IBUF_BUFG
     SLICE_X65Y69         FDRE                                         r  mycount_reg[21]/C
-                         clock pessimism              0.272    15.114    
-                         clock uncertainty           -0.035    15.079    
+                         clock pessimism              0.272    15.114    <hidden>
+                         clock uncertainty           -0.035    15.079    <hidden>
     SLICE_X65Y69         FDRE (Setup_fdre_C_D)        0.062    15.141    mycount_reg[21]
   -------------------------------------------------------------------
-                         required time                         15.141    
-                         arrival time                          -7.683    
+                         required time                         15.141    <hidden>
+                         arrival time                          -7.683    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.457    
+                         slack                                  7.457    <hidden>
 
 Slack (MET) :             7.478ns  (required time - arrival time)
   Source:                 mycount_reg[1]/C
@@ -540,8 +540,8 @@ Slack (MET) :             7.478ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    CLOCK_IBUF
@@ -572,22 +572,22 @@ Slack (MET) :             7.478ns  (required time - arrival time)
     SLICE_X65Y69         FDRE                                         r  mycount_reg[23]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  CLOCK (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  CLOCK
                          net (fo=0)                   0.000    10.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.495    14.842    CLOCK_IBUF_BUFG
     SLICE_X65Y69         FDRE                                         r  mycount_reg[23]/C
-                         clock pessimism              0.272    15.114    
-                         clock uncertainty           -0.035    15.079    
+                         clock pessimism              0.272    15.114    <hidden>
+                         clock uncertainty           -0.035    15.079    <hidden>
     SLICE_X65Y69         FDRE (Setup_fdre_C_D)        0.062    15.141    mycount_reg[23]
   -------------------------------------------------------------------
-                         required time                         15.141    
-                         arrival time                          -7.662    
+                         required time                         15.141    <hidden>
+                         arrival time                          -7.662    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.478    
+                         slack                                  7.478    <hidden>
 
 Slack (MET) :             7.552ns  (required time - arrival time)
   Source:                 mycount_reg[1]/C
@@ -611,8 +611,8 @@ Slack (MET) :             7.552ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    CLOCK_IBUF
@@ -643,22 +643,22 @@ Slack (MET) :             7.552ns  (required time - arrival time)
     SLICE_X65Y69         FDRE                                         r  mycount_reg[22]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  CLOCK (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  CLOCK
                          net (fo=0)                   0.000    10.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.495    14.842    CLOCK_IBUF_BUFG
     SLICE_X65Y69         FDRE                                         r  mycount_reg[22]/C
-                         clock pessimism              0.272    15.114    
-                         clock uncertainty           -0.035    15.079    
+                         clock pessimism              0.272    15.114    <hidden>
+                         clock uncertainty           -0.035    15.079    <hidden>
     SLICE_X65Y69         FDRE (Setup_fdre_C_D)        0.062    15.141    mycount_reg[22]
   -------------------------------------------------------------------
-                         required time                         15.141    
-                         arrival time                          -7.588    
+                         required time                         15.141    <hidden>
+                         arrival time                          -7.588    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.552    
+                         slack                                  7.552    <hidden>
 
 Slack (MET) :             7.568ns  (required time - arrival time)
   Source:                 mycount_reg[1]/C
@@ -682,8 +682,8 @@ Slack (MET) :             7.568ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    CLOCK_IBUF
@@ -714,22 +714,22 @@ Slack (MET) :             7.568ns  (required time - arrival time)
     SLICE_X65Y69         FDRE                                         r  mycount_reg[20]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  CLOCK (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  CLOCK
                          net (fo=0)                   0.000    10.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.495    14.842    CLOCK_IBUF_BUFG
     SLICE_X65Y69         FDRE                                         r  mycount_reg[20]/C
-                         clock pessimism              0.272    15.114    
-                         clock uncertainty           -0.035    15.079    
+                         clock pessimism              0.272    15.114    <hidden>
+                         clock uncertainty           -0.035    15.079    <hidden>
     SLICE_X65Y69         FDRE (Setup_fdre_C_D)        0.062    15.141    mycount_reg[20]
   -------------------------------------------------------------------
-                         required time                         15.141    
-                         arrival time                          -7.572    
+                         required time                         15.141    <hidden>
+                         arrival time                          -7.572    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.568    
+                         slack                                  7.568    <hidden>
 
 Slack (MET) :             7.572ns  (required time - arrival time)
   Source:                 mycount_reg[1]/C
@@ -753,8 +753,8 @@ Slack (MET) :             7.572ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    CLOCK_IBUF
@@ -782,22 +782,22 @@ Slack (MET) :             7.572ns  (required time - arrival time)
     SLICE_X65Y68         FDRE                                         r  mycount_reg[17]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  CLOCK (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  CLOCK
                          net (fo=0)                   0.000    10.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.496    14.843    CLOCK_IBUF_BUFG
     SLICE_X65Y68         FDRE                                         r  mycount_reg[17]/C
-                         clock pessimism              0.272    15.115    
-                         clock uncertainty           -0.035    15.080    
+                         clock pessimism              0.272    15.115    <hidden>
+                         clock uncertainty           -0.035    15.080    <hidden>
     SLICE_X65Y68         FDRE (Setup_fdre_C_D)        0.062    15.142    mycount_reg[17]
   -------------------------------------------------------------------
-                         required time                         15.142    
-                         arrival time                          -7.569    
+                         required time                         15.142    <hidden>
+                         arrival time                          -7.569    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.572    
+                         slack                                  7.572    <hidden>
 
 Slack (MET) :             7.593ns  (required time - arrival time)
   Source:                 mycount_reg[1]/C
@@ -821,8 +821,8 @@ Slack (MET) :             7.593ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    CLOCK_IBUF
@@ -850,22 +850,22 @@ Slack (MET) :             7.593ns  (required time - arrival time)
     SLICE_X65Y68         FDRE                                         r  mycount_reg[19]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  CLOCK (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  CLOCK
                          net (fo=0)                   0.000    10.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.496    14.843    CLOCK_IBUF_BUFG
     SLICE_X65Y68         FDRE                                         r  mycount_reg[19]/C
-                         clock pessimism              0.272    15.115    
-                         clock uncertainty           -0.035    15.080    
+                         clock pessimism              0.272    15.115    <hidden>
+                         clock uncertainty           -0.035    15.080    <hidden>
     SLICE_X65Y68         FDRE (Setup_fdre_C_D)        0.062    15.142    mycount_reg[19]
   -------------------------------------------------------------------
-                         required time                         15.142    
-                         arrival time                          -7.548    
+                         required time                         15.142    <hidden>
+                         arrival time                          -7.548    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.593    
+                         slack                                  7.593    <hidden>
 
 Slack (MET) :             7.667ns  (required time - arrival time)
   Source:                 mycount_reg[1]/C
@@ -889,8 +889,8 @@ Slack (MET) :             7.667ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    CLOCK_IBUF
@@ -918,22 +918,22 @@ Slack (MET) :             7.667ns  (required time - arrival time)
     SLICE_X65Y68         FDRE                                         r  mycount_reg[18]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  CLOCK (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  CLOCK
                          net (fo=0)                   0.000    10.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.496    14.843    CLOCK_IBUF_BUFG
     SLICE_X65Y68         FDRE                                         r  mycount_reg[18]/C
-                         clock pessimism              0.272    15.115    
-                         clock uncertainty           -0.035    15.080    
+                         clock pessimism              0.272    15.115    <hidden>
+                         clock uncertainty           -0.035    15.080    <hidden>
     SLICE_X65Y68         FDRE (Setup_fdre_C_D)        0.062    15.142    mycount_reg[18]
   -------------------------------------------------------------------
-                         required time                         15.142    
-                         arrival time                          -7.474    
+                         required time                         15.142    <hidden>
+                         arrival time                          -7.474    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.667    
+                         slack                                  7.667    <hidden>
 
 
 
@@ -958,8 +958,8 @@ Slack (MET) :             0.252ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    CLOCK_IBUF
@@ -975,21 +975,21 @@ Slack (MET) :             0.252ns  (arrival time - required time)
     SLICE_X65Y64         FDRE                                         r  mycount_reg[3]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.856     1.988    CLOCK_IBUF_BUFG
     SLICE_X65Y64         FDRE                                         r  mycount_reg[3]/C
-                         clock pessimism             -0.515     1.473    
+                         clock pessimism             -0.515     1.473    <hidden>
     SLICE_X65Y64         FDRE (Hold_fdre_C_D)         0.105     1.578    mycount_reg[3]
   -------------------------------------------------------------------
-                         required time                         -1.578    
-                         arrival time                           1.830    
+                         required time                         -1.578    <hidden>
+                         arrival time                           1.830    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.252    
+                         slack                                  0.252    <hidden>
 
 Slack (MET) :             0.252ns  (arrival time - required time)
   Source:                 mycount_reg[11]/C
@@ -1008,8 +1008,8 @@ Slack (MET) :             0.252ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    CLOCK_IBUF
@@ -1025,21 +1025,21 @@ Slack (MET) :             0.252ns  (arrival time - required time)
     SLICE_X65Y66         FDRE                                         r  mycount_reg[11]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.855     1.986    CLOCK_IBUF_BUFG
     SLICE_X65Y66         FDRE                                         r  mycount_reg[11]/C
-                         clock pessimism             -0.514     1.472    
+                         clock pessimism             -0.514     1.472    <hidden>
     SLICE_X65Y66         FDRE (Hold_fdre_C_D)         0.105     1.577    mycount_reg[11]
   -------------------------------------------------------------------
-                         required time                         -1.577    
-                         arrival time                           1.829    
+                         required time                         -1.577    <hidden>
+                         arrival time                           1.829    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.252    
+                         slack                                  0.252    <hidden>
 
 Slack (MET) :             0.252ns  (arrival time - required time)
   Source:                 mycount_reg[15]/C
@@ -1058,8 +1058,8 @@ Slack (MET) :             0.252ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    CLOCK_IBUF
@@ -1075,21 +1075,21 @@ Slack (MET) :             0.252ns  (arrival time - required time)
     SLICE_X65Y67         FDRE                                         r  mycount_reg[15]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.854     1.985    CLOCK_IBUF_BUFG
     SLICE_X65Y67         FDRE                                         r  mycount_reg[15]/C
-                         clock pessimism             -0.514     1.471    
+                         clock pessimism             -0.514     1.471    <hidden>
     SLICE_X65Y67         FDRE (Hold_fdre_C_D)         0.105     1.576    mycount_reg[15]
   -------------------------------------------------------------------
-                         required time                         -1.576    
-                         arrival time                           1.828    
+                         required time                         -1.576    <hidden>
+                         arrival time                           1.828    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.252    
+                         slack                                  0.252    <hidden>
 
 Slack (MET) :             0.252ns  (arrival time - required time)
   Source:                 mycount_reg[19]/C
@@ -1108,8 +1108,8 @@ Slack (MET) :             0.252ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    CLOCK_IBUF
@@ -1125,21 +1125,21 @@ Slack (MET) :             0.252ns  (arrival time - required time)
     SLICE_X65Y68         FDRE                                         r  mycount_reg[19]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.853     1.984    CLOCK_IBUF_BUFG
     SLICE_X65Y68         FDRE                                         r  mycount_reg[19]/C
-                         clock pessimism             -0.514     1.470    
+                         clock pessimism             -0.514     1.470    <hidden>
     SLICE_X65Y68         FDRE (Hold_fdre_C_D)         0.105     1.575    mycount_reg[19]
   -------------------------------------------------------------------
-                         required time                         -1.575    
-                         arrival time                           1.827    
+                         required time                         -1.575    <hidden>
+                         arrival time                           1.827    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.252    
+                         slack                                  0.252    <hidden>
 
 Slack (MET) :             0.252ns  (arrival time - required time)
   Source:                 mycount_reg[23]/C
@@ -1158,8 +1158,8 @@ Slack (MET) :             0.252ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    CLOCK_IBUF
@@ -1175,21 +1175,21 @@ Slack (MET) :             0.252ns  (arrival time - required time)
     SLICE_X65Y69         FDRE                                         r  mycount_reg[23]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.851     1.983    CLOCK_IBUF_BUFG
     SLICE_X65Y69         FDRE                                         r  mycount_reg[23]/C
-                         clock pessimism             -0.514     1.469    
+                         clock pessimism             -0.514     1.469    <hidden>
     SLICE_X65Y69         FDRE (Hold_fdre_C_D)         0.105     1.574    mycount_reg[23]
   -------------------------------------------------------------------
-                         required time                         -1.574    
-                         arrival time                           1.826    
+                         required time                         -1.574    <hidden>
+                         arrival time                           1.826    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.252    
+                         slack                                  0.252    <hidden>
 
 Slack (MET) :             0.252ns  (arrival time - required time)
   Source:                 mycount_reg[7]/C
@@ -1208,8 +1208,8 @@ Slack (MET) :             0.252ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    CLOCK_IBUF
@@ -1225,21 +1225,21 @@ Slack (MET) :             0.252ns  (arrival time - required time)
     SLICE_X65Y65         FDRE                                         r  mycount_reg[7]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.855     1.987    CLOCK_IBUF_BUFG
     SLICE_X65Y65         FDRE                                         r  mycount_reg[7]/C
-                         clock pessimism             -0.514     1.473    
+                         clock pessimism             -0.514     1.473    <hidden>
     SLICE_X65Y65         FDRE (Hold_fdre_C_D)         0.105     1.578    mycount_reg[7]
   -------------------------------------------------------------------
-                         required time                         -1.578    
-                         arrival time                           1.830    
+                         required time                         -1.578    <hidden>
+                         arrival time                           1.830    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.252    
+                         slack                                  0.252    <hidden>
 
 Slack (MET) :             0.256ns  (arrival time - required time)
   Source:                 mycount_reg[12]/C
@@ -1258,8 +1258,8 @@ Slack (MET) :             0.256ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    CLOCK_IBUF
@@ -1275,21 +1275,21 @@ Slack (MET) :             0.256ns  (arrival time - required time)
     SLICE_X65Y67         FDRE                                         r  mycount_reg[12]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.854     1.985    CLOCK_IBUF_BUFG
     SLICE_X65Y67         FDRE                                         r  mycount_reg[12]/C
-                         clock pessimism             -0.514     1.471    
+                         clock pessimism             -0.514     1.471    <hidden>
     SLICE_X65Y67         FDRE (Hold_fdre_C_D)         0.105     1.576    mycount_reg[12]
   -------------------------------------------------------------------
-                         required time                         -1.576    
-                         arrival time                           1.832    
+                         required time                         -1.576    <hidden>
+                         arrival time                           1.832    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.256    
+                         slack                                  0.256    <hidden>
 
 Slack (MET) :             0.256ns  (arrival time - required time)
   Source:                 mycount_reg[16]/C
@@ -1308,8 +1308,8 @@ Slack (MET) :             0.256ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    CLOCK_IBUF
@@ -1325,21 +1325,21 @@ Slack (MET) :             0.256ns  (arrival time - required time)
     SLICE_X65Y68         FDRE                                         r  mycount_reg[16]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.853     1.984    CLOCK_IBUF_BUFG
     SLICE_X65Y68         FDRE                                         r  mycount_reg[16]/C
-                         clock pessimism             -0.514     1.470    
+                         clock pessimism             -0.514     1.470    <hidden>
     SLICE_X65Y68         FDRE (Hold_fdre_C_D)         0.105     1.575    mycount_reg[16]
   -------------------------------------------------------------------
-                         required time                         -1.575    
-                         arrival time                           1.831    
+                         required time                         -1.575    <hidden>
+                         arrival time                           1.831    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.256    
+                         slack                                  0.256    <hidden>
 
 Slack (MET) :             0.256ns  (arrival time - required time)
   Source:                 mycount_reg[20]/C
@@ -1358,8 +1358,8 @@ Slack (MET) :             0.256ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    CLOCK_IBUF
@@ -1375,21 +1375,21 @@ Slack (MET) :             0.256ns  (arrival time - required time)
     SLICE_X65Y69         FDRE                                         r  mycount_reg[20]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.851     1.983    CLOCK_IBUF_BUFG
     SLICE_X65Y69         FDRE                                         r  mycount_reg[20]/C
-                         clock pessimism             -0.514     1.469    
+                         clock pessimism             -0.514     1.469    <hidden>
     SLICE_X65Y69         FDRE (Hold_fdre_C_D)         0.105     1.574    mycount_reg[20]
   -------------------------------------------------------------------
-                         required time                         -1.574    
-                         arrival time                           1.830    
+                         required time                         -1.574    <hidden>
+                         arrival time                           1.830    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.256    
+                         slack                                  0.256    <hidden>
 
 Slack (MET) :             0.256ns  (arrival time - required time)
   Source:                 mycount_reg[24]/C
@@ -1408,8 +1408,8 @@ Slack (MET) :             0.256ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    CLOCK_IBUF
@@ -1425,21 +1425,21 @@ Slack (MET) :             0.256ns  (arrival time - required time)
     SLICE_X65Y70         FDRE                                         r  mycount_reg[24]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    CLOCK_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  CLOCK_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.850     1.982    CLOCK_IBUF_BUFG
     SLICE_X65Y70         FDRE                                         r  mycount_reg[24]/C
-                         clock pessimism             -0.514     1.468    
+                         clock pessimism             -0.514     1.468    <hidden>
     SLICE_X65Y70         FDRE (Hold_fdre_C_D)         0.105     1.573    mycount_reg[24]
   -------------------------------------------------------------------
-                         required time                         -1.573    
-                         arrival time                           1.829    
+                         required time                         -1.573    <hidden>
+                         arrival time                           1.829    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.256    
+                         slack                                  0.256    <hidden>
 
 
 
@@ -1515,7 +1515,7 @@ Slack:                    inf
                          net (fo=1, routed)           2.052     2.570    PO_OBUF[7]
     E5                   OBUF (Prop_obuf_I_O)         3.516     6.086 r  PO_OBUF[7]_inst/O
                          net (fo=0)                   0.000     6.086    PO[7]
-    E5                                                                r  PO[7] (OUT)
+    E5                                                                r  PO[7]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -1535,7 +1535,7 @@ Slack:                    inf
                          net (fo=3, routed)           2.093     2.549    PO_OBUF[0]
     G1                   OBUF (Prop_obuf_I_O)         3.520     6.069 r  PO_OBUF[0]_inst/O
                          net (fo=0)                   0.000     6.069    PO[0]
-    G1                                                                r  PO[0] (OUT)
+    G1                                                                r  PO[0]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -1555,7 +1555,7 @@ Slack:                    inf
                          net (fo=1, routed)           1.674     2.192    temp_reg[5]_lopt_replica_1
     E2                   OBUF (Prop_obuf_I_O)         3.545     5.737 r  PO_OBUF[5]_inst/O
                          net (fo=0)                   0.000     5.737    PO[5]
-    E2                                                                r  PO[5] (OUT)
+    E2                                                                r  PO[5]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -1575,7 +1575,7 @@ Slack:                    inf
                          net (fo=1, routed)           1.673     2.191    temp_reg[4]_lopt_replica_1
     E1                   OBUF (Prop_obuf_I_O)         3.519     5.710 r  PO_OBUF[4]_inst/O
                          net (fo=0)                   0.000     5.710    PO[4]
-    E1                                                                r  PO[4] (OUT)
+    E1                                                                r  PO[4]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -1595,7 +1595,7 @@ Slack:                    inf
                          net (fo=1, routed)           1.670     2.188    temp_reg[3]_lopt_replica_1
     F2                   OBUF (Prop_obuf_I_O)         3.522     5.710 r  PO_OBUF[3]_inst/O
                          net (fo=0)                   0.000     5.710    PO[3]
-    F2                                                                r  PO[3] (OUT)
+    F2                                                                r  PO[3]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -1615,7 +1615,7 @@ Slack:                    inf
                          net (fo=1, routed)           1.659     2.177    temp_reg[6]_lopt_replica_1
     E3                   OBUF (Prop_obuf_I_O)         3.531     5.708 r  PO_OBUF[6]_inst/O
                          net (fo=0)                   0.000     5.708    PO[6]
-    E3                                                                r  PO[6] (OUT)
+    E3                                                                r  PO[6]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -1635,7 +1635,7 @@ Slack:                    inf
                          net (fo=1, routed)           1.668     2.124    temp_reg[1]_lopt_replica_1
     G2                   OBUF (Prop_obuf_I_O)         3.520     5.644 r  PO_OBUF[1]_inst/O
                          net (fo=0)                   0.000     5.644    PO[1]
-    G2                                                                r  PO[1] (OUT)
+    G2                                                                r  PO[1]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -1655,7 +1655,7 @@ Slack:                    inf
                          net (fo=1, routed)           1.526     2.044    temp_reg[2]_lopt_replica_1
     F1                   OBUF (Prop_obuf_I_O)         3.523     5.566 r  PO_OBUF[2]_inst/O
                          net (fo=0)                   0.000     5.566    PO[2]
-    F1                                                                r  PO[2] (OUT)
+    F1                                                                r  PO[2]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -1669,7 +1669,7 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    J5                                                0.000     0.000 r  SI (IN)
+    J5                                                0.000     0.000 r  SI
                          net (fo=0)                   0.000     0.000    SI
     J5                   IBUF (Prop_ibuf_I_O)         1.443     1.443 r  SI_IBUF_inst/O
                          net (fo=1, routed)           1.083     2.526    SI_IBUF
@@ -1902,8 +1902,8 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    CLOCK_IBUF
@@ -1915,7 +1915,7 @@ Slack:                    inf
                          net (fo=16, routed)          2.018     7.611    myclk_OBUF
     A4                   OBUF (Prop_obuf_I_O)         3.542    11.154 r  myclk_OBUF_inst/O
                          net (fo=0)                   0.000    11.154    myclk
-    A4                                                                r  myclk (OUT)
+    A4                                                                r  myclk
   -------------------------------------------------------------------    -------------------
 
 
@@ -1941,8 +1941,8 @@ Slack:                    inf
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  CLOCK (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  CLOCK
                          net (fo=0)                   0.000     0.000    CLOCK
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  CLOCK_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    CLOCK_IBUF
@@ -1954,7 +1954,7 @@ Slack:                    inf
                          net (fo=16, routed)          0.547     2.157    myclk_OBUF
     A4                   OBUF (Prop_obuf_I_O)         1.243     3.400 r  myclk_OBUF_inst/O
                          net (fo=0)                   0.000     3.400    myclk
-    A4                                                                r  myclk (OUT)
+    A4                                                                r  myclk
   -------------------------------------------------------------------    -------------------
 
 

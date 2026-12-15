@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="impl_1" LaunchPart="xc7s50csga324-1" LaunchTime="1796311621">
+<GenRun Id="impl_1" LaunchPart="xc7s50csga324-1" LaunchTime="1797366660">
   <File Type="PA-TCL" Name="Shift_Register.tcl"/>
   <File Type="REPORTS-TCL" Name="Shift_Register_reports.tcl"/>
   <File Type="INIT-TIMING" Name="Shift_Register_timing_summary_init.rpt"/>
@@ -62,7 +62,11 @@
   <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="Shift_Register_bus_skew_postroute_physopted.rpt"/>
   <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="Shift_Register_bus_skew_postroute_physopted.pb"/>
   <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="Shift_Register_bus_skew_postroute_physopted.rpx"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="Shift_Register.nts"/>
+  <File Type="NOC_SOLUTION_FILE" Name="Shift_Register.ncr"/>
   <File Type="BG-BIT" Name="Shift_Register.bit"/>
+  <File Type="BG-XML" Name="Shift_Register.xml"/>
+  <File Type="BG-WRITE-BITSTREAM-XML" Name="write_bitstream.xml"/>
   <File Type="BG-BIN" Name="Shift_Register.bin"/>
   <File Type="BITSTR-MSK" Name="Shift_Register.msk"/>
   <File Type="BITSTR-RBT" Name="Shift_Register.rbt"/>
@@ -141,14 +145,6 @@
   </FileSet>
   <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
     <Filter Type="Utils"/>
-    <File Path="$PSRCDIR/utils_1/imports/synth_1/Shift_Register.dcp">
-      <FileInfo>
-        <Attr Name="UsedIn" Val="synthesis"/>
-        <Attr Name="UsedIn" Val="implementation"/>
-        <Attr Name="UsedInSteps" Val="synth_1"/>
-        <Attr Name="AutoDcp" Val="1"/>
-      </FileInfo>
-    </File>
     <Config>
       <Option Name="TopAutoSet" Val="TRUE"/>
     </Config>
