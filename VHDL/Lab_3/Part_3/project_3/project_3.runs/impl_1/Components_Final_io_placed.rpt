@@ -1,8 +1,8 @@
-Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------
-| Tool Version              : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
-| Date                      : Thu Dec 10 14:38:21 2026
-| Host                      : S-6J13R04 running 64-bit major release  (build 9200)
+| Tool Version              : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date                      : Wed Dec 16 18:42:33 2026
+| Host                      : DavidLaptop running 64-bit major release  (build 9200)
 | Command                   : report_io -file Components_Final_io_placed.rpt
 | Design                    : Components_Final
 | Device                    : xc7s50

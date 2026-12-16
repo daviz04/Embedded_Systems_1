@@ -1,8 +1,8 @@
-Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
-| Date         : Thu Dec 10 14:38:37 2026
-| Host         : S-6J13R04 running 64-bit major release  (build 9200)
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Wed Dec 16 18:42:49 2026
+| Host         : DavidLaptop running 64-bit major release  (build 9200)
 | Command      : report_timing_summary -max_paths 10 -routable_nets -report_unconstrained -file Components_Final_timing_summary_routed.rpt -pb Components_Final_timing_summary_routed.pb -rpx Components_Final_timing_summary_routed.rpx -warn_on_violation
 | Design       : Components_Final
 | Device       : 7s50-csga324
@@ -245,8 +245,8 @@ Slack (MET) :             7.339ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    Fin_IBUF
@@ -280,22 +280,22 @@ Slack (MET) :             7.339ns  (required time - arrival time)
     SLICE_X64Y94         FDRE                                         r  NG/mycount_reg[25]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  Fin (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  Fin
                          net (fo=0)                   0.000    10.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.506    14.853    NG/clk
     SLICE_X64Y94         FDRE                                         r  NG/mycount_reg[25]/C
-                         clock pessimism              0.272    15.125    
-                         clock uncertainty           -0.035    15.090    
+                         clock pessimism              0.272    15.125    <hidden>
+                         clock uncertainty           -0.035    15.090    <hidden>
     SLICE_X64Y94         FDRE (Setup_fdre_C_D)        0.109    15.199    NG/mycount_reg[25]
   -------------------------------------------------------------------
-                         required time                         15.199    
-                         arrival time                          -7.859    
+                         required time                         15.199    <hidden>
+                         arrival time                          -7.859    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.339    
+                         slack                                  7.339    <hidden>
 
 Slack (MET) :             7.423ns  (required time - arrival time)
   Source:                 NG/mycount_reg[1]/C
@@ -319,8 +319,8 @@ Slack (MET) :             7.423ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    Fin_IBUF
@@ -354,22 +354,22 @@ Slack (MET) :             7.423ns  (required time - arrival time)
     SLICE_X64Y94         FDRE                                         r  NG/mycount_reg[26]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  Fin (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  Fin
                          net (fo=0)                   0.000    10.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.506    14.853    NG/clk
     SLICE_X64Y94         FDRE                                         r  NG/mycount_reg[26]/C
-                         clock pessimism              0.272    15.125    
-                         clock uncertainty           -0.035    15.090    
+                         clock pessimism              0.272    15.125    <hidden>
+                         clock uncertainty           -0.035    15.090    <hidden>
     SLICE_X64Y94         FDRE (Setup_fdre_C_D)        0.109    15.199    NG/mycount_reg[26]
   -------------------------------------------------------------------
-                         required time                         15.199    
-                         arrival time                          -7.775    
+                         required time                         15.199    <hidden>
+                         arrival time                          -7.775    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.423    
+                         slack                                  7.423    <hidden>
 
 Slack (MET) :             7.443ns  (required time - arrival time)
   Source:                 NG/mycount_reg[1]/C
@@ -393,8 +393,8 @@ Slack (MET) :             7.443ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    Fin_IBUF
@@ -428,22 +428,22 @@ Slack (MET) :             7.443ns  (required time - arrival time)
     SLICE_X64Y94         FDRE                                         r  NG/mycount_reg[24]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  Fin (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  Fin
                          net (fo=0)                   0.000    10.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.506    14.853    NG/clk
     SLICE_X64Y94         FDRE                                         r  NG/mycount_reg[24]/C
-                         clock pessimism              0.272    15.125    
-                         clock uncertainty           -0.035    15.090    
+                         clock pessimism              0.272    15.125    <hidden>
+                         clock uncertainty           -0.035    15.090    <hidden>
     SLICE_X64Y94         FDRE (Setup_fdre_C_D)        0.109    15.199    NG/mycount_reg[24]
   -------------------------------------------------------------------
-                         required time                         15.199    
-                         arrival time                          -7.755    
+                         required time                         15.199    <hidden>
+                         arrival time                          -7.755    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.443    
+                         slack                                  7.443    <hidden>
 
 Slack (MET) :             7.456ns  (required time - arrival time)
   Source:                 NG/mycount_reg[1]/C
@@ -467,8 +467,8 @@ Slack (MET) :             7.456ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    Fin_IBUF
@@ -499,22 +499,22 @@ Slack (MET) :             7.456ns  (required time - arrival time)
     SLICE_X64Y93         FDRE                                         r  NG/mycount_reg[21]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  Fin (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  Fin
                          net (fo=0)                   0.000    10.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.506    14.853    NG/clk
     SLICE_X64Y93         FDRE                                         r  NG/mycount_reg[21]/C
-                         clock pessimism              0.272    15.125    
-                         clock uncertainty           -0.035    15.090    
+                         clock pessimism              0.272    15.125    <hidden>
+                         clock uncertainty           -0.035    15.090    <hidden>
     SLICE_X64Y93         FDRE (Setup_fdre_C_D)        0.109    15.199    NG/mycount_reg[21]
   -------------------------------------------------------------------
-                         required time                         15.199    
-                         arrival time                          -7.742    
+                         required time                         15.199    <hidden>
+                         arrival time                          -7.742    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.456    
+                         slack                                  7.456    <hidden>
 
 Slack (MET) :             7.464ns  (required time - arrival time)
   Source:                 NG/mycount_reg[1]/C
@@ -538,8 +538,8 @@ Slack (MET) :             7.464ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    Fin_IBUF
@@ -570,22 +570,22 @@ Slack (MET) :             7.464ns  (required time - arrival time)
     SLICE_X64Y93         FDRE                                         r  NG/mycount_reg[23]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  Fin (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  Fin
                          net (fo=0)                   0.000    10.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.506    14.853    NG/clk
     SLICE_X64Y93         FDRE                                         r  NG/mycount_reg[23]/C
-                         clock pessimism              0.272    15.125    
-                         clock uncertainty           -0.035    15.090    
+                         clock pessimism              0.272    15.125    <hidden>
+                         clock uncertainty           -0.035    15.090    <hidden>
     SLICE_X64Y93         FDRE (Setup_fdre_C_D)        0.109    15.199    NG/mycount_reg[23]
   -------------------------------------------------------------------
-                         required time                         15.199    
-                         arrival time                          -7.734    
+                         required time                         15.199    <hidden>
+                         arrival time                          -7.734    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.464    
+                         slack                                  7.464    <hidden>
 
 Slack (MET) :             7.540ns  (required time - arrival time)
   Source:                 NG/mycount_reg[1]/C
@@ -609,8 +609,8 @@ Slack (MET) :             7.540ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    Fin_IBUF
@@ -641,22 +641,22 @@ Slack (MET) :             7.540ns  (required time - arrival time)
     SLICE_X64Y93         FDRE                                         r  NG/mycount_reg[22]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  Fin (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  Fin
                          net (fo=0)                   0.000    10.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.506    14.853    NG/clk
     SLICE_X64Y93         FDRE                                         r  NG/mycount_reg[22]/C
-                         clock pessimism              0.272    15.125    
-                         clock uncertainty           -0.035    15.090    
+                         clock pessimism              0.272    15.125    <hidden>
+                         clock uncertainty           -0.035    15.090    <hidden>
     SLICE_X64Y93         FDRE (Setup_fdre_C_D)        0.109    15.199    NG/mycount_reg[22]
   -------------------------------------------------------------------
-                         required time                         15.199    
-                         arrival time                          -7.658    
+                         required time                         15.199    <hidden>
+                         arrival time                          -7.658    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.540    
+                         slack                                  7.540    <hidden>
 
 Slack (MET) :             7.560ns  (required time - arrival time)
   Source:                 NG/mycount_reg[1]/C
@@ -680,8 +680,8 @@ Slack (MET) :             7.560ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    Fin_IBUF
@@ -712,22 +712,22 @@ Slack (MET) :             7.560ns  (required time - arrival time)
     SLICE_X64Y93         FDRE                                         r  NG/mycount_reg[20]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  Fin (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  Fin
                          net (fo=0)                   0.000    10.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.506    14.853    NG/clk
     SLICE_X64Y93         FDRE                                         r  NG/mycount_reg[20]/C
-                         clock pessimism              0.272    15.125    
-                         clock uncertainty           -0.035    15.090    
+                         clock pessimism              0.272    15.125    <hidden>
+                         clock uncertainty           -0.035    15.090    <hidden>
     SLICE_X64Y93         FDRE (Setup_fdre_C_D)        0.109    15.199    NG/mycount_reg[20]
   -------------------------------------------------------------------
-                         required time                         15.199    
-                         arrival time                          -7.638    
+                         required time                         15.199    <hidden>
+                         arrival time                          -7.638    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.560    
+                         slack                                  7.560    <hidden>
 
 Slack (MET) :             7.572ns  (required time - arrival time)
   Source:                 NG/mycount_reg[1]/C
@@ -751,8 +751,8 @@ Slack (MET) :             7.572ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    Fin_IBUF
@@ -780,22 +780,22 @@ Slack (MET) :             7.572ns  (required time - arrival time)
     SLICE_X64Y92         FDRE                                         r  NG/mycount_reg[17]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  Fin (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  Fin
                          net (fo=0)                   0.000    10.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.505    14.852    NG/clk
     SLICE_X64Y92         FDRE                                         r  NG/mycount_reg[17]/C
-                         clock pessimism              0.272    15.124    
-                         clock uncertainty           -0.035    15.089    
+                         clock pessimism              0.272    15.124    <hidden>
+                         clock uncertainty           -0.035    15.089    <hidden>
     SLICE_X64Y92         FDRE (Setup_fdre_C_D)        0.109    15.198    NG/mycount_reg[17]
   -------------------------------------------------------------------
-                         required time                         15.198    
-                         arrival time                          -7.625    
+                         required time                         15.198    <hidden>
+                         arrival time                          -7.625    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.572    
+                         slack                                  7.572    <hidden>
 
 Slack (MET) :             7.580ns  (required time - arrival time)
   Source:                 NG/mycount_reg[1]/C
@@ -819,8 +819,8 @@ Slack (MET) :             7.580ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    Fin_IBUF
@@ -848,22 +848,22 @@ Slack (MET) :             7.580ns  (required time - arrival time)
     SLICE_X64Y92         FDRE                                         r  NG/mycount_reg[19]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  Fin (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  Fin
                          net (fo=0)                   0.000    10.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.505    14.852    NG/clk
     SLICE_X64Y92         FDRE                                         r  NG/mycount_reg[19]/C
-                         clock pessimism              0.272    15.124    
-                         clock uncertainty           -0.035    15.089    
+                         clock pessimism              0.272    15.124    <hidden>
+                         clock uncertainty           -0.035    15.089    <hidden>
     SLICE_X64Y92         FDRE (Setup_fdre_C_D)        0.109    15.198    NG/mycount_reg[19]
   -------------------------------------------------------------------
-                         required time                         15.198    
-                         arrival time                          -7.617    
+                         required time                         15.198    <hidden>
+                         arrival time                          -7.617    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.580    
+                         slack                                  7.580    <hidden>
 
 Slack (MET) :             7.656ns  (required time - arrival time)
   Source:                 NG/mycount_reg[1]/C
@@ -887,8 +887,8 @@ Slack (MET) :             7.656ns  (required time - arrival time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.458     1.458 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.972     3.430    Fin_IBUF
@@ -916,22 +916,22 @@ Slack (MET) :             7.656ns  (required time - arrival time)
     SLICE_X64Y92         FDRE                                         r  NG/mycount_reg[18]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)      10.000    10.000 r  
-    F14                                               0.000    10.000 r  Fin (IN)
+                         (clock gclk rise edge)      10.000    10.000 r  <hidden>
+    F14                                               0.000    10.000 r  Fin
                          net (fo=0)                   0.000    10.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         1.388    11.388 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           1.868    13.256    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.347 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          1.505    14.852    NG/clk
     SLICE_X64Y92         FDRE                                         r  NG/mycount_reg[18]/C
-                         clock pessimism              0.272    15.124    
-                         clock uncertainty           -0.035    15.089    
+                         clock pessimism              0.272    15.124    <hidden>
+                         clock uncertainty           -0.035    15.089    <hidden>
     SLICE_X64Y92         FDRE (Setup_fdre_C_D)        0.109    15.198    NG/mycount_reg[18]
   -------------------------------------------------------------------
-                         required time                         15.198    
-                         arrival time                          -7.541    
+                         required time                         15.198    <hidden>
+                         arrival time                          -7.541    <hidden>
   -------------------------------------------------------------------
-                         slack                                  7.656    
+                         slack                                  7.656    <hidden>
 
 
 
@@ -956,8 +956,8 @@ Slack (MET) :             0.254ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    Fin_IBUF
@@ -973,21 +973,21 @@ Slack (MET) :             0.254ns  (arrival time - required time)
     SLICE_X64Y90         FDRE                                         r  NG/mycount_reg[10]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.860     1.992    NG/clk
     SLICE_X64Y90         FDRE                                         r  NG/mycount_reg[10]/C
-                         clock pessimism             -0.516     1.476    
+                         clock pessimism             -0.516     1.476    <hidden>
     SLICE_X64Y90         FDRE (Hold_fdre_C_D)         0.134     1.610    NG/mycount_reg[10]
   -------------------------------------------------------------------
-                         required time                         -1.610    
-                         arrival time                           1.865    
+                         required time                         -1.610    <hidden>
+                         arrival time                           1.865    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.254    
+                         slack                                  0.254    <hidden>
 
 Slack (MET) :             0.254ns  (arrival time - required time)
   Source:                 NG/mycount_reg[14]/C
@@ -1006,8 +1006,8 @@ Slack (MET) :             0.254ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    Fin_IBUF
@@ -1023,21 +1023,21 @@ Slack (MET) :             0.254ns  (arrival time - required time)
     SLICE_X64Y91         FDRE                                         r  NG/mycount_reg[14]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.860     1.992    NG/clk
     SLICE_X64Y91         FDRE                                         r  NG/mycount_reg[14]/C
-                         clock pessimism             -0.516     1.476    
+                         clock pessimism             -0.516     1.476    <hidden>
     SLICE_X64Y91         FDRE (Hold_fdre_C_D)         0.134     1.610    NG/mycount_reg[14]
   -------------------------------------------------------------------
-                         required time                         -1.610    
-                         arrival time                           1.865    
+                         required time                         -1.610    <hidden>
+                         arrival time                           1.865    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.254    
+                         slack                                  0.254    <hidden>
 
 Slack (MET) :             0.254ns  (arrival time - required time)
   Source:                 NG/mycount_reg[18]/C
@@ -1056,8 +1056,8 @@ Slack (MET) :             0.254ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    Fin_IBUF
@@ -1073,71 +1073,21 @@ Slack (MET) :             0.254ns  (arrival time - required time)
     SLICE_X64Y92         FDRE                                         r  NG/mycount_reg[18]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.860     1.992    NG/clk
     SLICE_X64Y92         FDRE                                         r  NG/mycount_reg[18]/C
-                         clock pessimism             -0.516     1.476    
+                         clock pessimism             -0.516     1.476    <hidden>
     SLICE_X64Y92         FDRE (Hold_fdre_C_D)         0.134     1.610    NG/mycount_reg[18]
   -------------------------------------------------------------------
-                         required time                         -1.610    
-                         arrival time                           1.865    
+                         required time                         -1.610    <hidden>
+                         arrival time                           1.865    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.254    
-
-Slack (MET) :             0.254ns  (arrival time - required time)
-  Source:                 NG/mycount_reg[22]/C
-                            (rising edge-triggered cell FDRE clocked by gclk  {rise@0.000ns fall@5.000ns period=10.000ns})
-  Destination:            NG/mycount_reg[22]/D
-                            (rising edge-triggered cell FDRE clocked by gclk  {rise@0.000ns fall@5.000ns period=10.000ns})
-  Path Group:             gclk
-  Path Type:              Hold (Min at Fast Process Corner)
-  Requirement:            0.000ns  (gclk rise@0.000ns - gclk rise@0.000ns)
-  Data Path Delay:        0.388ns  (logic 0.274ns (70.550%)  route 0.114ns (29.450%))
-  Logic Levels:           1  (CARRY4=1)
-  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
-    Destination Clock Delay (DCD):    1.993ns
-    Source Clock Delay      (SCD):    1.477ns
-    Clock Pessimism Removal (CPR):    0.516ns
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
-                         net (fo=0)                   0.000     0.000    Fin
-    F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  Fin_IBUF_inst/O
-                         net (fo=1, routed)           0.634     0.861    Fin_IBUF
-    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.887 r  Fin_IBUF_BUFG_inst/O
-                         net (fo=27, routed)          0.591     1.477    NG/clk
-    SLICE_X64Y93         FDRE                                         r  NG/mycount_reg[22]/C
-  -------------------------------------------------------------------    -------------------
-    SLICE_X64Y93         FDRE (Prop_fdre_C_Q)         0.164     1.641 r  NG/mycount_reg[22]/Q
-                         net (fo=1, routed)           0.114     1.756    NG/mycount_reg_n_0_[22]
-    SLICE_X64Y93         CARRY4 (Prop_carry4_S[2]_O[2])
-                                                      0.110     1.866 r  NG/mycount_reg[20]_i_1/O[2]
-                         net (fo=1, routed)           0.000     1.866    NG/mycount_reg[20]_i_1_n_5
-    SLICE_X64Y93         FDRE                                         r  NG/mycount_reg[22]/D
-  -------------------------------------------------------------------    -------------------
-
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
-                         net (fo=0)                   0.000     0.000    Fin
-    F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  Fin_IBUF_inst/O
-                         net (fo=1, routed)           0.689     1.103    Fin_IBUF
-    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  Fin_IBUF_BUFG_inst/O
-                         net (fo=27, routed)          0.861     1.993    NG/clk
-    SLICE_X64Y93         FDRE                                         r  NG/mycount_reg[22]/C
-                         clock pessimism             -0.516     1.477    
-    SLICE_X64Y93         FDRE (Hold_fdre_C_D)         0.134     1.611    NG/mycount_reg[22]
-  -------------------------------------------------------------------
-                         required time                         -1.611    
-                         arrival time                           1.866    
-  -------------------------------------------------------------------
-                         slack                                  0.254    
+                         slack                                  0.254    <hidden>
 
 Slack (MET) :             0.254ns  (arrival time - required time)
   Source:                 NG/mycount_reg[2]/C
@@ -1156,8 +1106,8 @@ Slack (MET) :             0.254ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    Fin_IBUF
@@ -1173,21 +1123,21 @@ Slack (MET) :             0.254ns  (arrival time - required time)
     SLICE_X64Y88         FDRE                                         r  NG/mycount_reg[2]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.860     1.991    NG/clk
     SLICE_X64Y88         FDRE                                         r  NG/mycount_reg[2]/C
-                         clock pessimism             -0.516     1.475    
+                         clock pessimism             -0.516     1.475    <hidden>
     SLICE_X64Y88         FDRE (Hold_fdre_C_D)         0.134     1.609    NG/mycount_reg[2]
   -------------------------------------------------------------------
-                         required time                         -1.609    
-                         arrival time                           1.864    
+                         required time                         -1.609    <hidden>
+                         arrival time                           1.864    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.254    
+                         slack                                  0.254    <hidden>
 
 Slack (MET) :             0.254ns  (arrival time - required time)
   Source:                 NG/mycount_reg[6]/C
@@ -1206,8 +1156,8 @@ Slack (MET) :             0.254ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    Fin_IBUF
@@ -1223,71 +1173,21 @@ Slack (MET) :             0.254ns  (arrival time - required time)
     SLICE_X64Y89         FDRE                                         r  NG/mycount_reg[6]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.860     1.991    NG/clk
     SLICE_X64Y89         FDRE                                         r  NG/mycount_reg[6]/C
-                         clock pessimism             -0.516     1.475    
+                         clock pessimism             -0.516     1.475    <hidden>
     SLICE_X64Y89         FDRE (Hold_fdre_C_D)         0.134     1.609    NG/mycount_reg[6]
   -------------------------------------------------------------------
-                         required time                         -1.609    
-                         arrival time                           1.864    
+                         required time                         -1.609    <hidden>
+                         arrival time                           1.864    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.254    
-
-Slack (MET) :             0.290ns  (arrival time - required time)
-  Source:                 NG/mycount_reg[22]/C
-                            (rising edge-triggered cell FDRE clocked by gclk  {rise@0.000ns fall@5.000ns period=10.000ns})
-  Destination:            NG/mycount_reg[23]/D
-                            (rising edge-triggered cell FDRE clocked by gclk  {rise@0.000ns fall@5.000ns period=10.000ns})
-  Path Group:             gclk
-  Path Type:              Hold (Min at Fast Process Corner)
-  Requirement:            0.000ns  (gclk rise@0.000ns - gclk rise@0.000ns)
-  Data Path Delay:        0.424ns  (logic 0.310ns (73.048%)  route 0.114ns (26.952%))
-  Logic Levels:           1  (CARRY4=1)
-  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
-    Destination Clock Delay (DCD):    1.993ns
-    Source Clock Delay      (SCD):    1.477ns
-    Clock Pessimism Removal (CPR):    0.516ns
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
-                         net (fo=0)                   0.000     0.000    Fin
-    F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  Fin_IBUF_inst/O
-                         net (fo=1, routed)           0.634     0.861    Fin_IBUF
-    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.887 r  Fin_IBUF_BUFG_inst/O
-                         net (fo=27, routed)          0.591     1.477    NG/clk
-    SLICE_X64Y93         FDRE                                         r  NG/mycount_reg[22]/C
-  -------------------------------------------------------------------    -------------------
-    SLICE_X64Y93         FDRE (Prop_fdre_C_Q)         0.164     1.641 r  NG/mycount_reg[22]/Q
-                         net (fo=1, routed)           0.114     1.756    NG/mycount_reg_n_0_[22]
-    SLICE_X64Y93         CARRY4 (Prop_carry4_S[2]_O[3])
-                                                      0.146     1.902 r  NG/mycount_reg[20]_i_1/O[3]
-                         net (fo=1, routed)           0.000     1.902    NG/mycount_reg[20]_i_1_n_4
-    SLICE_X64Y93         FDRE                                         r  NG/mycount_reg[23]/D
-  -------------------------------------------------------------------    -------------------
-
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
-                         net (fo=0)                   0.000     0.000    Fin
-    F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  Fin_IBUF_inst/O
-                         net (fo=1, routed)           0.689     1.103    Fin_IBUF
-    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  Fin_IBUF_BUFG_inst/O
-                         net (fo=27, routed)          0.861     1.993    NG/clk
-    SLICE_X64Y93         FDRE                                         r  NG/mycount_reg[23]/C
-                         clock pessimism             -0.516     1.477    
-    SLICE_X64Y93         FDRE (Hold_fdre_C_D)         0.134     1.611    NG/mycount_reg[23]
-  -------------------------------------------------------------------
-                         required time                         -1.611    
-                         arrival time                           1.902    
-  -------------------------------------------------------------------
-                         slack                                  0.290    
+                         slack                                  0.254    <hidden>
 
 Slack (MET) :             0.290ns  (arrival time - required time)
   Source:                 NG/mycount_reg[10]/C
@@ -1306,8 +1206,8 @@ Slack (MET) :             0.290ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    Fin_IBUF
@@ -1323,21 +1223,21 @@ Slack (MET) :             0.290ns  (arrival time - required time)
     SLICE_X64Y90         FDRE                                         r  NG/mycount_reg[11]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.860     1.992    NG/clk
     SLICE_X64Y90         FDRE                                         r  NG/mycount_reg[11]/C
-                         clock pessimism             -0.516     1.476    
+                         clock pessimism             -0.516     1.476    <hidden>
     SLICE_X64Y90         FDRE (Hold_fdre_C_D)         0.134     1.610    NG/mycount_reg[11]
   -------------------------------------------------------------------
-                         required time                         -1.610    
-                         arrival time                           1.901    
+                         required time                         -1.610    <hidden>
+                         arrival time                           1.901    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.290    
+                         slack                                  0.290    <hidden>
 
 Slack (MET) :             0.290ns  (arrival time - required time)
   Source:                 NG/mycount_reg[14]/C
@@ -1356,8 +1256,8 @@ Slack (MET) :             0.290ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    Fin_IBUF
@@ -1373,21 +1273,21 @@ Slack (MET) :             0.290ns  (arrival time - required time)
     SLICE_X64Y91         FDRE                                         r  NG/mycount_reg[15]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.860     1.992    NG/clk
     SLICE_X64Y91         FDRE                                         r  NG/mycount_reg[15]/C
-                         clock pessimism             -0.516     1.476    
+                         clock pessimism             -0.516     1.476    <hidden>
     SLICE_X64Y91         FDRE (Hold_fdre_C_D)         0.134     1.610    NG/mycount_reg[15]
   -------------------------------------------------------------------
-                         required time                         -1.610    
-                         arrival time                           1.901    
+                         required time                         -1.610    <hidden>
+                         arrival time                           1.901    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.290    
+                         slack                                  0.290    <hidden>
 
 Slack (MET) :             0.290ns  (arrival time - required time)
   Source:                 NG/mycount_reg[18]/C
@@ -1406,8 +1306,8 @@ Slack (MET) :             0.290ns  (arrival time - required time)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           0.634     0.861    Fin_IBUF
@@ -1423,21 +1323,121 @@ Slack (MET) :             0.290ns  (arrival time - required time)
     SLICE_X64Y92         FDRE                                         r  NG/mycount_reg[19]/D
   -------------------------------------------------------------------    -------------------
 
-                         (clock gclk rise edge)       0.000     0.000 r  
-    F14                                               0.000     0.000 r  Fin (IN)
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
                          net (fo=0)                   0.000     0.000    Fin
     F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  Fin_IBUF_inst/O
                          net (fo=1, routed)           0.689     1.103    Fin_IBUF
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  Fin_IBUF_BUFG_inst/O
                          net (fo=27, routed)          0.860     1.992    NG/clk
     SLICE_X64Y92         FDRE                                         r  NG/mycount_reg[19]/C
-                         clock pessimism             -0.516     1.476    
+                         clock pessimism             -0.516     1.476    <hidden>
     SLICE_X64Y92         FDRE (Hold_fdre_C_D)         0.134     1.610    NG/mycount_reg[19]
   -------------------------------------------------------------------
-                         required time                         -1.610    
-                         arrival time                           1.901    
+                         required time                         -1.610    <hidden>
+                         arrival time                           1.901    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.290    
+                         slack                                  0.290    <hidden>
+
+Slack (MET) :             0.290ns  (arrival time - required time)
+  Source:                 NG/mycount_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by gclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            NG/mycount_reg[3]/D
+                            (rising edge-triggered cell FDRE clocked by gclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             gclk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (gclk rise@0.000ns - gclk rise@0.000ns)
+  Data Path Delay:        0.424ns  (logic 0.310ns (73.048%)  route 0.114ns (26.952%))
+  Logic Levels:           1  (CARRY4=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.991ns
+    Source Clock Delay      (SCD):    1.475ns
+    Clock Pessimism Removal (CPR):    0.516ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
+                         net (fo=0)                   0.000     0.000    Fin
+    F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  Fin_IBUF_inst/O
+                         net (fo=1, routed)           0.634     0.861    Fin_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.887 r  Fin_IBUF_BUFG_inst/O
+                         net (fo=27, routed)          0.589     1.475    NG/clk
+    SLICE_X64Y88         FDRE                                         r  NG/mycount_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X64Y88         FDRE (Prop_fdre_C_Q)         0.164     1.639 r  NG/mycount_reg[2]/Q
+                         net (fo=1, routed)           0.114     1.754    NG/mycount_reg_n_0_[2]
+    SLICE_X64Y88         CARRY4 (Prop_carry4_S[2]_O[3])
+                                                      0.146     1.900 r  NG/mycount_reg[0]_i_1/O[3]
+                         net (fo=1, routed)           0.000     1.900    NG/mycount_reg[0]_i_1_n_4
+    SLICE_X64Y88         FDRE                                         r  NG/mycount_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
+                         net (fo=0)                   0.000     0.000    Fin
+    F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  Fin_IBUF_inst/O
+                         net (fo=1, routed)           0.689     1.103    Fin_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  Fin_IBUF_BUFG_inst/O
+                         net (fo=27, routed)          0.860     1.991    NG/clk
+    SLICE_X64Y88         FDRE                                         r  NG/mycount_reg[3]/C
+                         clock pessimism             -0.516     1.475    <hidden>
+    SLICE_X64Y88         FDRE (Hold_fdre_C_D)         0.134     1.609    NG/mycount_reg[3]
+  -------------------------------------------------------------------
+                         required time                         -1.609    <hidden>
+                         arrival time                           1.900    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.290    <hidden>
+
+Slack (MET) :             0.290ns  (arrival time - required time)
+  Source:                 NG/mycount_reg[6]/C
+                            (rising edge-triggered cell FDRE clocked by gclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            NG/mycount_reg[7]/D
+                            (rising edge-triggered cell FDRE clocked by gclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             gclk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (gclk rise@0.000ns - gclk rise@0.000ns)
+  Data Path Delay:        0.424ns  (logic 0.310ns (73.048%)  route 0.114ns (26.952%))
+  Logic Levels:           1  (CARRY4=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.991ns
+    Source Clock Delay      (SCD):    1.475ns
+    Clock Pessimism Removal (CPR):    0.516ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
+                         net (fo=0)                   0.000     0.000    Fin
+    F14                  IBUF (Prop_ibuf_I_O)         0.226     0.226 r  Fin_IBUF_inst/O
+                         net (fo=1, routed)           0.634     0.861    Fin_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.887 r  Fin_IBUF_BUFG_inst/O
+                         net (fo=27, routed)          0.589     1.475    NG/clk
+    SLICE_X64Y89         FDRE                                         r  NG/mycount_reg[6]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X64Y89         FDRE (Prop_fdre_C_Q)         0.164     1.639 r  NG/mycount_reg[6]/Q
+                         net (fo=1, routed)           0.114     1.754    NG/mycount_reg_n_0_[6]
+    SLICE_X64Y89         CARRY4 (Prop_carry4_S[2]_O[3])
+                                                      0.146     1.900 r  NG/mycount_reg[4]_i_1/O[3]
+                         net (fo=1, routed)           0.000     1.900    NG/mycount_reg[4]_i_1_n_4
+    SLICE_X64Y89         FDRE                                         r  NG/mycount_reg[7]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock gclk rise edge)       0.000     0.000 r  <hidden>
+    F14                                               0.000     0.000 r  Fin
+                         net (fo=0)                   0.000     0.000    Fin
+    F14                  IBUF (Prop_ibuf_I_O)         0.414     0.414 r  Fin_IBUF_inst/O
+                         net (fo=1, routed)           0.689     1.103    Fin_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.132 r  Fin_IBUF_BUFG_inst/O
+                         net (fo=27, routed)          0.860     1.991    NG/clk
+    SLICE_X64Y89         FDRE                                         r  NG/mycount_reg[7]/C
+                         clock pessimism             -0.516     1.475    <hidden>
+    SLICE_X64Y89         FDRE (Hold_fdre_C_D)         0.134     1.609    NG/mycount_reg[7]
+  -------------------------------------------------------------------
+                         required time                         -1.609    <hidden>
+                         arrival time                           1.900    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.290    <hidden>
 
 
 
@@ -1503,20 +1503,20 @@ Slack:                    inf
                             (output port)
   Path Group:             (none)
   Path Type:              Max at Slow Process Corner
-  Data Path Delay:        10.318ns  (logic 5.104ns (49.466%)  route 5.214ns (50.534%))
+  Data Path Delay:        10.285ns  (logic 5.104ns (49.623%)  route 5.181ns (50.377%))
   Logic Levels:           3  (IBUF=1 LUT1=1 OBUF=1)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    T2                                                0.000     0.000 f  DSI[3] (IN)
+    T2                                                0.000     0.000 f  DSI[3]
                          net (fo=0)                   0.000     0.000    DSI[3]
     T2                   IBUF (Prop_ibuf_I_O)         1.445     1.445 f  DSI_IBUF[3]_inst/O
-                         net (fo=1, routed)           2.342     3.788    SEG/DSI_IBUF[3]
-    SLICE_X65Y61         LUT1 (Prop_lut1_I0_O)        0.124     3.912 r  SEG/DSO_OBUF[3]_inst_i_1/O
-                         net (fo=1, routed)           2.872     6.783    DSO_OBUF[3]
-    A8                   OBUF (Prop_obuf_I_O)         3.534    10.318 r  DSO_OBUF[3]_inst/O
-                         net (fo=0)                   0.000    10.318    DSO[3]
-    A8                                                                r  DSO[3] (OUT)
+                         net (fo=1, routed)           1.937     3.383    SEG/DSI_IBUF[3]
+    SLICE_X65Y55         LUT1 (Prop_lut1_I0_O)        0.124     3.507 r  SEG/DSO_OBUF[3]_inst_i_1/O
+                         net (fo=1, routed)           3.244     6.751    DSO_OBUF[3]
+    A8                   OBUF (Prop_obuf_I_O)         3.534    10.285 r  DSO_OBUF[3]_inst/O
+                         net (fo=0)                   0.000    10.285    DSO[3]
+    A8                                                                r  DSO[3]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -1526,20 +1526,20 @@ Slack:                    inf
                             (output port)
   Path Group:             (none)
   Path Type:              Max at Slow Process Corner
-  Data Path Delay:        10.034ns  (logic 5.104ns (50.868%)  route 4.930ns (49.132%))
+  Data Path Delay:        10.012ns  (logic 5.104ns (50.981%)  route 4.908ns (49.019%))
   Logic Levels:           3  (IBUF=1 LUT1=1 OBUF=1)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    U1                                                0.000     0.000 f  DSI[2] (IN)
+    U1                                                0.000     0.000 f  DSI[2]
                          net (fo=0)                   0.000     0.000    DSI[2]
     U1                   IBUF (Prop_ibuf_I_O)         1.453     1.453 f  DSI_IBUF[2]_inst/O
-                         net (fo=1, routed)           2.355     3.807    SEG/DSI_IBUF[2]
-    SLICE_X65Y61         LUT1 (Prop_lut1_I0_O)        0.124     3.931 r  SEG/DSO_OBUF[2]_inst_i_1/O
-                         net (fo=1, routed)           2.575     6.507    DSO_OBUF[2]
-    C7                   OBUF (Prop_obuf_I_O)         3.527    10.034 r  DSO_OBUF[2]_inst/O
-                         net (fo=0)                   0.000    10.034    DSO[2]
-    C7                                                                r  DSO[2] (OUT)
+                         net (fo=1, routed)           1.870     3.322    SEG/DSI_IBUF[2]
+    SLICE_X65Y55         LUT1 (Prop_lut1_I0_O)        0.124     3.446 r  SEG/DSO_OBUF[2]_inst_i_1/O
+                         net (fo=1, routed)           3.038     6.484    DSO_OBUF[2]
+    C7                   OBUF (Prop_obuf_I_O)         3.527    10.012 r  DSO_OBUF[2]_inst/O
+                         net (fo=0)                   0.000    10.012    DSO[2]
+    C7                                                                r  DSO[2]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -1549,20 +1549,20 @@ Slack:                    inf
                             (output port)
   Path Group:             (none)
   Path Type:              Max at Slow Process Corner
-  Data Path Delay:        9.842ns  (logic 5.104ns (51.858%)  route 4.738ns (48.142%))
+  Data Path Delay:        9.850ns  (logic 5.104ns (51.812%)  route 4.747ns (48.188%))
   Logic Levels:           3  (IBUF=1 LUT1=1 OBUF=1)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    V2                                                0.000     0.000 f  DSI[0] (IN)
+    V2                                                0.000     0.000 f  DSI[0]
                          net (fo=0)                   0.000     0.000    DSI[0]
     V2                   IBUF (Prop_ibuf_I_O)         1.461     1.461 f  DSI_IBUF[0]_inst/O
-                         net (fo=1, routed)           2.105     3.566    SEG/DSI_IBUF[0]
-    SLICE_X65Y54         LUT1 (Prop_lut1_I0_O)        0.124     3.690 r  SEG/DSO_OBUF[0]_inst_i_1/O
-                         net (fo=1, routed)           2.633     6.323    DSO_OBUF[0]
-    D5                   OBUF (Prop_obuf_I_O)         3.519     9.842 r  DSO_OBUF[0]_inst/O
-                         net (fo=0)                   0.000     9.842    DSO[0]
-    D5                                                                r  DSO[0] (OUT)
+                         net (fo=1, routed)           2.171     3.632    SEG/DSI_IBUF[0]
+    SLICE_X65Y55         LUT1 (Prop_lut1_I0_O)        0.124     3.756 r  SEG/DSO_OBUF[0]_inst_i_1/O
+                         net (fo=1, routed)           2.575     6.331    DSO_OBUF[0]
+    D5                   OBUF (Prop_obuf_I_O)         3.519     9.850 r  DSO_OBUF[0]_inst/O
+                         net (fo=0)                   0.000     9.850    DSO[0]
+    D5                                                                r  DSO[0]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -1572,20 +1572,86 @@ Slack:                    inf
                             (output port)
   Path Group:             (none)
   Path Type:              Max at Slow Process Corner
-  Data Path Delay:        9.676ns  (logic 5.102ns (52.734%)  route 4.573ns (47.266%))
+  Data Path Delay:        9.503ns  (logic 5.102ns (53.696%)  route 4.400ns (46.304%))
   Logic Levels:           3  (IBUF=1 LUT1=1 OBUF=1)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    U2                                                0.000     0.000 f  DSI[1] (IN)
+    U2                                                0.000     0.000 f  DSI[1]
                          net (fo=0)                   0.000     0.000    DSI[1]
     U2                   IBUF (Prop_ibuf_I_O)         1.454     1.454 f  DSI_IBUF[1]_inst/O
-                         net (fo=1, routed)           1.939     3.394    SEG/DSI_IBUF[1]
-    SLICE_X65Y50         LUT1 (Prop_lut1_I0_O)        0.124     3.518 r  SEG/DSO_OBUF[1]_inst_i_1/O
-                         net (fo=1, routed)           2.634     6.151    DSO_OBUF[1]
-    C4                   OBUF (Prop_obuf_I_O)         3.524     9.676 r  DSO_OBUF[1]_inst/O
-                         net (fo=0)                   0.000     9.676    DSO[1]
-    C4                                                                r  DSO[1] (OUT)
+                         net (fo=1, routed)           1.724     3.178    SEG/DSI_IBUF[1]
+    SLICE_X65Y55         LUT1 (Prop_lut1_I0_O)        0.124     3.302 r  SEG/DSO_OBUF[1]_inst_i_1/O
+                         net (fo=1, routed)           2.676     5.978    DSO_OBUF[1]
+    C4                   OBUF (Prop_obuf_I_O)         3.524     9.503 r  DSO_OBUF[1]_inst/O
+                         net (fo=0)                   0.000     9.503    DSO[1]
+    C4                                                                r  DSO[1]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 NG/number_temp_reg[2]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            display[5]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        7.029ns  (logic 4.331ns (61.615%)  route 2.698ns (38.385%))
+  Logic Levels:           3  (FDRE=1 LUT4=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X65Y94         FDRE                         0.000     0.000 r  NG/number_temp_reg[2]/C
+    SLICE_X65Y94         FDRE (Prop_fdre_C_Q)         0.456     0.456 r  NG/number_temp_reg[2]/Q
+                         net (fo=7, routed)           0.833     1.289    NG/number_temp_reg_n_0_[2]
+    SLICE_X65Y92         LUT4 (Prop_lut4_I1_O)        0.154     1.443 r  NG/display_OBUF[5]_inst_i_1/O
+                         net (fo=1, routed)           1.864     3.308    display_OBUF[5]
+    C5                   OBUF (Prop_obuf_I_O)         3.721     7.029 r  display_OBUF[5]_inst/O
+                         net (fo=0)                   0.000     7.029    display[5]
+    C5                                                                r  display[5]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 NG/number_temp_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            display[0]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        6.982ns  (logic 4.330ns (62.006%)  route 2.653ns (37.994%))
+  Logic Levels:           3  (FDRE=1 LUT4=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X65Y93         FDRE                         0.000     0.000 r  NG/number_temp_reg[0]/C
+    SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.456     0.456 r  NG/number_temp_reg[0]/Q
+                         net (fo=7, routed)           0.845     1.301    NG/number_temp_reg_n_0_[0]
+    SLICE_X65Y92         LUT4 (Prop_lut4_I1_O)        0.152     1.453 r  NG/display_OBUF[0]_inst_i_1/O
+                         net (fo=1, routed)           1.808     3.261    display_OBUF[0]
+    B5                   OBUF (Prop_obuf_I_O)         3.722     6.982 r  display_OBUF[0]_inst/O
+                         net (fo=0)                   0.000     6.982    display[0]
+    B5                                                                r  display[0]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 NG/number_temp_reg[2]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            display[4]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        6.876ns  (logic 4.123ns (59.964%)  route 2.753ns (40.036%))
+  Logic Levels:           3  (FDRE=1 LUT4=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X65Y94         FDRE                         0.000     0.000 r  NG/number_temp_reg[2]/C
+    SLICE_X65Y94         FDRE (Prop_fdre_C_Q)         0.456     0.456 r  NG/number_temp_reg[2]/Q
+                         net (fo=7, routed)           0.833     1.289    NG/number_temp_reg_n_0_[2]
+    SLICE_X65Y92         LUT4 (Prop_lut4_I3_O)        0.124     1.413 r  NG/display_OBUF[4]_inst_i_1/O
+                         net (fo=1, routed)           1.919     3.333    display_OBUF[4]
+    A5                   OBUF (Prop_obuf_I_O)         3.543     6.876 r  display_OBUF[4]_inst/O
+                         net (fo=0)                   0.000     6.876    display[4]
+    A5                                                                r  display[4]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -1595,85 +1661,41 @@ Slack:                    inf
                             (output port)
   Path Group:             (none)
   Path Type:              Max at Slow Process Corner
-  Data Path Delay:        7.144ns  (logic 4.350ns (60.887%)  route 2.794ns (39.113%))
+  Data Path Delay:        6.866ns  (logic 4.356ns (63.442%)  route 2.510ns (36.558%))
   Logic Levels:           3  (FDRE=1 LUT4=1 OBUF=1)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
     SLICE_X65Y93         FDRE                         0.000     0.000 r  NG/number_temp_reg[0]/C
     SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.456     0.456 r  NG/number_temp_reg[0]/Q
-                         net (fo=7, routed)           0.968     1.424    NG/number_temp[0]
-    SLICE_X65Y94         LUT4 (Prop_lut4_I2_O)        0.152     1.576 r  NG/display_OBUF[3]_inst_i_1/O
-                         net (fo=1, routed)           1.826     3.402    display_OBUF[3]
-    B7                   OBUF (Prop_obuf_I_O)         3.742     7.144 r  display_OBUF[3]_inst/O
-                         net (fo=0)                   0.000     7.144    display[3]
-    B7                                                                r  display[3] (OUT)
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 NG/number_temp_reg[2]/C
-                            (rising edge-triggered cell FDRE)
-  Destination:            display[0]
-                            (output port)
-  Path Group:             (none)
-  Path Type:              Max at Slow Process Corner
-  Data Path Delay:        7.123ns  (logic 4.330ns (60.780%)  route 2.794ns (39.220%))
-  Logic Levels:           3  (FDRE=1 LUT4=1 OBUF=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X65Y94         FDRE                         0.000     0.000 r  NG/number_temp_reg[2]/C
-    SLICE_X65Y94         FDRE (Prop_fdre_C_Q)         0.456     0.456 r  NG/number_temp_reg[2]/Q
-                         net (fo=7, routed)           0.986     1.442    NG/number_temp[2]
-    SLICE_X65Y92         LUT4 (Prop_lut4_I2_O)        0.152     1.594 r  NG/display_OBUF[0]_inst_i_1/O
-                         net (fo=1, routed)           1.808     3.402    display_OBUF[0]
-    B5                   OBUF (Prop_obuf_I_O)         3.722     7.123 r  display_OBUF[0]_inst/O
-                         net (fo=0)                   0.000     7.123    display[0]
-    B5                                                                r  display[0] (OUT)
+                         net (fo=7, routed)           0.847     1.303    NG/number_temp_reg_n_0_[0]
+    SLICE_X65Y92         LUT4 (Prop_lut4_I2_O)        0.152     1.455 r  NG/display_OBUF[3]_inst_i_1/O
+                         net (fo=1, routed)           1.663     3.118    display_OBUF[3]
+    B7                   OBUF (Prop_obuf_I_O)         3.748     6.866 r  display_OBUF[3]_inst/O
+                         net (fo=0)                   0.000     6.866    display[3]
+    B7                                                                r  display[3]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
   Source:                 NG/number_temp_reg[0]/C
                             (rising edge-triggered cell FDRE)
-  Destination:            display[5]
+  Destination:            display[1]
                             (output port)
   Path Group:             (none)
   Path Type:              Max at Slow Process Corner
-  Data Path Delay:        7.109ns  (logic 4.334ns (60.958%)  route 2.776ns (39.042%))
+  Data Path Delay:        6.752ns  (logic 4.095ns (60.643%)  route 2.657ns (39.357%))
   Logic Levels:           3  (FDRE=1 LUT4=1 OBUF=1)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
     SLICE_X65Y93         FDRE                         0.000     0.000 r  NG/number_temp_reg[0]/C
     SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.456     0.456 r  NG/number_temp_reg[0]/Q
-                         net (fo=7, routed)           0.967     1.423    NG/number_temp[0]
-    SLICE_X65Y94         LUT4 (Prop_lut4_I2_O)        0.152     1.575 r  NG/display_OBUF[5]_inst_i_1/O
-                         net (fo=1, routed)           1.808     3.384    display_OBUF[5]
-    C5                   OBUF (Prop_obuf_I_O)         3.726     7.109 r  display_OBUF[5]_inst/O
-                         net (fo=0)                   0.000     7.109    display[5]
-    C5                                                                r  display[5] (OUT)
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 NG/number_temp_reg[0]/C
-                            (rising edge-triggered cell FDRE)
-  Destination:            display[4]
-                            (output port)
-  Path Group:             (none)
-  Path Type:              Max at Slow Process Corner
-  Data Path Delay:        7.025ns  (logic 4.123ns (58.689%)  route 2.902ns (41.311%))
-  Logic Levels:           3  (FDRE=1 LUT4=1 OBUF=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X65Y93         FDRE                         0.000     0.000 r  NG/number_temp_reg[0]/C
-    SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.456     0.456 f  NG/number_temp_reg[0]/Q
-                         net (fo=7, routed)           0.967     1.423    NG/number_temp[0]
-    SLICE_X65Y94         LUT4 (Prop_lut4_I1_O)        0.124     1.547 r  NG/display_OBUF[4]_inst_i_1/O
-                         net (fo=1, routed)           1.935     3.482    display_OBUF[4]
-    A5                   OBUF (Prop_obuf_I_O)         3.543     7.025 r  display_OBUF[4]_inst/O
-                         net (fo=0)                   0.000     7.025    display[4]
-    A5                                                                r  display[4] (OUT)
+                         net (fo=7, routed)           0.845     1.301    NG/number_temp_reg_n_0_[0]
+    SLICE_X65Y92         LUT4 (Prop_lut4_I3_O)        0.124     1.425 r  NG/display_OBUF[1]_inst_i_1/O
+                         net (fo=1, routed)           1.812     3.237    display_OBUF[1]
+    D6                   OBUF (Prop_obuf_I_O)         3.515     6.752 r  display_OBUF[1]_inst/O
+                         net (fo=0)                   0.000     6.752    display[1]
+    D6                                                                r  display[1]
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -1683,41 +1705,19 @@ Slack:                    inf
                             (output port)
   Path Group:             (none)
   Path Type:              Max at Slow Process Corner
-  Data Path Delay:        6.934ns  (logic 4.115ns (59.342%)  route 2.819ns (40.658%))
+  Data Path Delay:        6.676ns  (logic 4.115ns (61.640%)  route 2.561ns (38.360%))
   Logic Levels:           3  (FDRE=1 LUT4=1 OBUF=1)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
     SLICE_X65Y93         FDRE                         0.000     0.000 r  NG/number_temp_reg[0]/C
     SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.456     0.456 r  NG/number_temp_reg[0]/Q
-                         net (fo=7, routed)           0.968     1.424    NG/number_temp[0]
-    SLICE_X65Y94         LUT4 (Prop_lut4_I3_O)        0.124     1.548 r  NG/display_OBUF[2]_inst_i_1/O
-                         net (fo=1, routed)           1.851     3.399    display_OBUF[2]
-    A7                   OBUF (Prop_obuf_I_O)         3.535     6.934 r  display_OBUF[2]_inst/O
-                         net (fo=0)                   0.000     6.934    display[2]
-    A7                                                                r  display[2] (OUT)
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 NG/number_temp_reg[1]/C
-                            (rising edge-triggered cell FDRE)
-  Destination:            display[6]
-                            (output port)
-  Path Group:             (none)
-  Path Type:              Max at Slow Process Corner
-  Data Path Delay:        6.898ns  (logic 4.106ns (59.523%)  route 2.792ns (40.477%))
-  Logic Levels:           3  (FDRE=1 LUT4=1 OBUF=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X65Y94         FDRE                         0.000     0.000 r  NG/number_temp_reg[1]/C
-    SLICE_X65Y94         FDRE (Prop_fdre_C_Q)         0.456     0.456 r  NG/number_temp_reg[1]/Q
-                         net (fo=7, routed)           1.121     1.577    NG/number_temp[1]
-    SLICE_X65Y93         LUT4 (Prop_lut4_I3_O)        0.124     1.701 r  NG/display_OBUF[6]_inst_i_1/O
-                         net (fo=1, routed)           1.670     3.372    display_OBUF[6]
-    D7                   OBUF (Prop_obuf_I_O)         3.526     6.898 r  display_OBUF[6]_inst/O
-                         net (fo=0)                   0.000     6.898    display[6]
-    D7                                                                r  display[6] (OUT)
+                         net (fo=7, routed)           0.847     1.303    NG/number_temp_reg_n_0_[0]
+    SLICE_X65Y92         LUT4 (Prop_lut4_I3_O)        0.124     1.427 r  NG/display_OBUF[2]_inst_i_1/O
+                         net (fo=1, routed)           1.713     3.141    display_OBUF[2]
+    A7                   OBUF (Prop_obuf_I_O)         3.535     6.676 r  display_OBUF[2]_inst/O
+                         net (fo=0)                   0.000     6.676    display[2]
+    A7                                                                r  display[2]
   -------------------------------------------------------------------    -------------------
 
 
@@ -1727,128 +1727,88 @@ Slack:                    inf
 Min Delay Paths
 --------------------------------------------------------------------------------------
 Slack:                    inf
+  Source:                 NG/FSM_onehot_sec_9_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            NG/FSM_onehot_sec_9_reg[1]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.219ns  (logic 0.141ns (64.352%)  route 0.078ns (35.648%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X65Y93         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[0]/C
+    SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.141     0.141 r  NG/FSM_onehot_sec_9_reg[0]/Q
+                         net (fo=3, routed)           0.078     0.219    NG/FSM_onehot_sec_9_reg_n_0_[0]
+    SLICE_X65Y93         FDRE                                         r  NG/FSM_onehot_sec_9_reg[1]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
   Source:                 NG/FSM_onehot_sec_9_reg[4]/C
                             (rising edge-triggered cell FDRE)
   Destination:            NG/FSM_onehot_sec_9_reg[5]/D
   Path Group:             (none)
   Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.265ns  (logic 0.141ns (53.235%)  route 0.124ns (46.765%))
+  Data Path Delay:        0.220ns  (logic 0.141ns (64.051%)  route 0.079ns (35.949%))
   Logic Levels:           1  (FDRE=1)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
     SLICE_X65Y93         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[4]/C
     SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.141     0.141 r  NG/FSM_onehot_sec_9_reg[4]/Q
-                         net (fo=2, routed)           0.124     0.265    NG/FSM_onehot_sec_9_reg_n_0_[4]
+                         net (fo=4, routed)           0.079     0.220    NG/FSM_onehot_sec_9_reg_n_0_[4]
     SLICE_X65Y93         FDRE                                         r  NG/FSM_onehot_sec_9_reg[5]/D
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
-  Source:                 NG/FSM_onehot_sec_9_reg[9]/C
+  Source:                 NG/FSM_onehot_sec_9_reg[1]/C
                             (rising edge-triggered cell FDRE)
-  Destination:            NG/FSM_onehot_sec_9_reg[0]/D
+  Destination:            NG/FSM_onehot_sec_9_reg[2]/D
   Path Group:             (none)
   Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.273ns  (logic 0.128ns (46.904%)  route 0.145ns (53.096%))
+  Data Path Delay:        0.263ns  (logic 0.128ns (48.640%)  route 0.135ns (51.360%))
   Logic Levels:           1  (FDRE=1)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    SLICE_X65Y93         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[9]/C
-    SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.128     0.128 r  NG/FSM_onehot_sec_9_reg[9]/Q
-                         net (fo=3, routed)           0.145     0.273    NG/FSM_onehot_sec_9_reg_n_0_[9]
-    SLICE_X65Y93         FDRE                                         r  NG/FSM_onehot_sec_9_reg[0]/D
+    SLICE_X65Y93         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[1]/C
+    SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.128     0.128 r  NG/FSM_onehot_sec_9_reg[1]/Q
+                         net (fo=5, routed)           0.135     0.263    NG/FSM_onehot_sec_9_reg_n_0_[1]
+    SLICE_X65Y93         FDRE                                         r  NG/FSM_onehot_sec_9_reg[2]/D
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
-  Source:                 NG/FSM_onehot_sec_9_reg[8]/C
+  Source:                 NG/FSM_onehot_sec_9_reg[7]/C
                             (rising edge-triggered cell FDRE)
-  Destination:            NG/number_temp_reg[2]/D
+  Destination:            NG/FSM_onehot_sec_9_reg[8]/D
   Path Group:             (none)
   Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.294ns  (logic 0.226ns (76.941%)  route 0.068ns (23.058%))
-  Logic Levels:           2  (FDRE=1 LUT4=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X65Y94         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[8]/C
-    SLICE_X65Y94         FDRE (Prop_fdre_C_Q)         0.128     0.128 r  NG/FSM_onehot_sec_9_reg[8]/Q
-                         net (fo=2, routed)           0.068     0.196    NG/FSM_onehot_sec_9_reg_n_0_[8]
-    SLICE_X65Y94         LUT4 (Prop_lut4_I0_O)        0.098     0.294 r  NG/number_temp[2]_i_1/O
-                         net (fo=1, routed)           0.000     0.294    NG/number_temp_0[2]
-    SLICE_X65Y94         FDRE                                         r  NG/number_temp_reg[2]/D
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 NG/FSM_onehot_sec_9_reg[0]/C
-                            (rising edge-triggered cell FDRE)
-  Destination:            NG/number_temp_reg[0]/D
-  Path Group:             (none)
-  Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.297ns  (logic 0.227ns (76.370%)  route 0.070ns (23.630%))
-  Logic Levels:           2  (FDRE=1 LUT6=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X65Y93         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[0]/C
-    SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.128     0.128 r  NG/FSM_onehot_sec_9_reg[0]/Q
-                         net (fo=2, routed)           0.070     0.198    NG/FSM_onehot_sec_9_reg_n_0_[0]
-    SLICE_X65Y93         LUT6 (Prop_lut6_I3_O)        0.099     0.297 r  NG/number_temp[0]_i_1/O
-                         net (fo=1, routed)           0.000     0.297    NG/number_temp_0[0]
-    SLICE_X65Y93         FDRE                                         r  NG/number_temp_reg[0]/D
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 NG/FSM_onehot_sec_9_reg[2]/C
-                            (rising edge-triggered cell FDRE)
-  Destination:            NG/FSM_onehot_sec_9_reg[3]/D
-  Path Group:             (none)
-  Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.320ns  (logic 0.141ns (44.020%)  route 0.179ns (55.980%))
+  Data Path Delay:        0.278ns  (logic 0.128ns (46.036%)  route 0.150ns (53.964%))
   Logic Levels:           1  (FDRE=1)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    SLICE_X65Y94         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[2]/C
-    SLICE_X65Y94         FDRE (Prop_fdre_C_Q)         0.141     0.141 r  NG/FSM_onehot_sec_9_reg[2]/Q
-                         net (fo=2, routed)           0.179     0.320    NG/FSM_onehot_sec_9_reg_n_0_[2]
-    SLICE_X65Y94         FDRE                                         r  NG/FSM_onehot_sec_9_reg[3]/D
+    SLICE_X65Y94         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[7]/C
+    SLICE_X65Y94         FDRE (Prop_fdre_C_Q)         0.128     0.128 r  NG/FSM_onehot_sec_9_reg[7]/Q
+                         net (fo=4, routed)           0.150     0.278    NG/FSM_onehot_sec_9_reg_n_0_[7]
+    SLICE_X65Y94         FDRE                                         r  NG/FSM_onehot_sec_9_reg[8]/D
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
-  Source:                 NG/FSM_onehot_sec_9_reg[5]/C
+  Source:                 NG/FSM_onehot_sec_9_reg[6]/C
                             (rising edge-triggered cell FDRE)
-  Destination:            NG/FSM_onehot_sec_9_reg[6]/D
+  Destination:            NG/FSM_onehot_sec_9_reg[7]/D
   Path Group:             (none)
   Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.330ns  (logic 0.141ns (42.783%)  route 0.189ns (57.217%))
+  Data Path Delay:        0.291ns  (logic 0.128ns (44.041%)  route 0.163ns (55.959%))
   Logic Levels:           1  (FDRE=1)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    SLICE_X65Y93         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[5]/C
-    SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.141     0.141 r  NG/FSM_onehot_sec_9_reg[5]/Q
-                         net (fo=3, routed)           0.189     0.330    NG/FSM_onehot_sec_9_reg_n_0_[5]
-    SLICE_X65Y93         FDRE                                         r  NG/FSM_onehot_sec_9_reg[6]/D
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 NG/FSM_onehot_sec_9_reg[2]/C
-                            (rising edge-triggered cell FDRE)
-  Destination:            NG/number_temp_reg[1]/D
-  Path Group:             (none)
-  Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.331ns  (logic 0.186ns (56.186%)  route 0.145ns (43.814%))
-  Logic Levels:           2  (FDRE=1 LUT4=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X65Y94         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[2]/C
-    SLICE_X65Y94         FDRE (Prop_fdre_C_Q)         0.141     0.141 r  NG/FSM_onehot_sec_9_reg[2]/Q
-                         net (fo=2, routed)           0.145     0.286    NG/FSM_onehot_sec_9_reg_n_0_[2]
-    SLICE_X65Y94         LUT4 (Prop_lut4_I3_O)        0.045     0.331 r  NG/number_temp[1]_i_1/O
-                         net (fo=1, routed)           0.000     0.331    NG/number_temp_0[1]
-    SLICE_X65Y94         FDRE                                         r  NG/number_temp_reg[1]/D
+    SLICE_X65Y94         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[6]/C
+    SLICE_X65Y94         FDRE (Prop_fdre_C_Q)         0.128     0.128 r  NG/FSM_onehot_sec_9_reg[6]/Q
+                         net (fo=4, routed)           0.163     0.291    NG/FSM_onehot_sec_9_reg_n_0_[6]
+    SLICE_X65Y94         FDRE                                         r  NG/FSM_onehot_sec_9_reg[7]/D
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -1857,51 +1817,89 @@ Slack:                    inf
   Destination:            NG/number_temp_reg[3]/D
   Path Group:             (none)
   Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.345ns  (logic 0.186ns (53.896%)  route 0.159ns (46.104%))
+  Data Path Delay:        0.294ns  (logic 0.226ns (76.941%)  route 0.068ns (23.058%))
   Logic Levels:           2  (FDRE=1 LUT3=1)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
     SLICE_X65Y93         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[5]/C
-    SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.141     0.141 r  NG/FSM_onehot_sec_9_reg[5]/Q
-                         net (fo=3, routed)           0.159     0.300    NG/FSM_onehot_sec_9_reg_n_0_[5]
-    SLICE_X65Y93         LUT3 (Prop_lut3_I0_O)        0.045     0.345 r  NG/number_temp[3]_i_1/O
-                         net (fo=1, routed)           0.000     0.345    NG/number_temp_0[3]
+    SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.128     0.128 r  NG/FSM_onehot_sec_9_reg[5]/Q
+                         net (fo=4, routed)           0.068     0.196    NG/FSM_onehot_sec_9_reg_n_0_[5]
+    SLICE_X65Y93         LUT3 (Prop_lut3_I0_O)        0.098     0.294 r  NG/number_temp[3]_i_1/O
+                         net (fo=1, routed)           0.000     0.294    NG/number_temp[3]
     SLICE_X65Y93         FDRE                                         r  NG/number_temp_reg[3]/D
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
-  Source:                 NG/FSM_onehot_sec_9_reg[0]/C
+  Source:                 NG/FSM_onehot_sec_9_reg[6]/C
                             (rising edge-triggered cell FDRE)
-  Destination:            NG/FSM_onehot_sec_9_reg[1]/D
+  Destination:            NG/number_temp_reg[1]/D
   Path Group:             (none)
   Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.346ns  (logic 0.128ns (36.988%)  route 0.218ns (63.012%))
-  Logic Levels:           1  (FDRE=1)
+  Data Path Delay:        0.323ns  (logic 0.227ns (70.198%)  route 0.096ns (29.802%))
+  Logic Levels:           2  (FDRE=1 LUT4=1)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    SLICE_X65Y93         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[0]/C
-    SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.128     0.128 r  NG/FSM_onehot_sec_9_reg[0]/Q
-                         net (fo=2, routed)           0.218     0.346    NG/FSM_onehot_sec_9_reg_n_0_[0]
-    SLICE_X65Y93         FDRE                                         r  NG/FSM_onehot_sec_9_reg[1]/D
+    SLICE_X65Y94         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[6]/C
+    SLICE_X65Y94         FDRE (Prop_fdre_C_Q)         0.128     0.128 r  NG/FSM_onehot_sec_9_reg[6]/Q
+                         net (fo=4, routed)           0.096     0.224    NG/FSM_onehot_sec_9_reg_n_0_[6]
+    SLICE_X65Y94         LUT4 (Prop_lut4_I0_O)        0.099     0.323 r  NG/number_temp[1]_i_1/O
+                         net (fo=1, routed)           0.000     0.323    NG/number_temp[1]
+    SLICE_X65Y94         FDRE                                         r  NG/number_temp_reg[1]/D
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
-  Source:                 NG/FSM_onehot_sec_9_reg[8]/C
+  Source:                 NG/FSM_onehot_sec_9_reg[5]/C
                             (rising edge-triggered cell FDRE)
-  Destination:            NG/FSM_onehot_sec_9_reg[9]/D
+  Destination:            NG/FSM_onehot_sec_9_reg[6]/D
   Path Group:             (none)
   Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.349ns  (logic 0.128ns (36.639%)  route 0.221ns (63.361%))
+  Data Path Delay:        0.336ns  (logic 0.128ns (38.102%)  route 0.208ns (61.898%))
   Logic Levels:           1  (FDRE=1)
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
-    SLICE_X65Y94         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[8]/C
-    SLICE_X65Y94         FDRE (Prop_fdre_C_Q)         0.128     0.128 r  NG/FSM_onehot_sec_9_reg[8]/Q
-                         net (fo=2, routed)           0.221     0.349    NG/FSM_onehot_sec_9_reg_n_0_[8]
-    SLICE_X65Y93         FDRE                                         r  NG/FSM_onehot_sec_9_reg[9]/D
+    SLICE_X65Y93         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[5]/C
+    SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.128     0.128 r  NG/FSM_onehot_sec_9_reg[5]/Q
+                         net (fo=4, routed)           0.208     0.336    NG/FSM_onehot_sec_9_reg_n_0_[5]
+    SLICE_X65Y94         FDRE                                         r  NG/FSM_onehot_sec_9_reg[6]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 NG/FSM_onehot_sec_9_reg[2]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            NG/FSM_onehot_sec_9_reg[3]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.346ns  (logic 0.128ns (37.029%)  route 0.218ns (62.971%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X65Y93         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[2]/C
+    SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.128     0.128 r  NG/FSM_onehot_sec_9_reg[2]/Q
+                         net (fo=4, routed)           0.218     0.346    NG/FSM_onehot_sec_9_reg_n_0_[2]
+    SLICE_X65Y93         FDRE                                         r  NG/FSM_onehot_sec_9_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 NG/FSM_onehot_sec_9_reg[3]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            NG/FSM_onehot_sec_9_reg[0]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.355ns  (logic 0.226ns (63.637%)  route 0.129ns (36.363%))
+  Logic Levels:           2  (FDRE=1 LUT5=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X65Y93         FDRE                         0.000     0.000 r  NG/FSM_onehot_sec_9_reg[3]/C
+    SLICE_X65Y93         FDRE (Prop_fdre_C_Q)         0.128     0.128 f  NG/FSM_onehot_sec_9_reg[3]/Q
+                         net (fo=5, routed)           0.129     0.257    NG/FSM_onehot_sec_9_reg_n_0_[3]
+    SLICE_X65Y93         LUT5 (Prop_lut5_I1_O)        0.098     0.355 r  NG/FSM_onehot_sec_9[0]_i_1/O
+                         net (fo=1, routed)           0.000     0.355    NG/FSM_onehot_sec_9[0]_i_1_n_0
+    SLICE_X65Y93         FDRE                                         r  NG/FSM_onehot_sec_9_reg[0]/D
   -------------------------------------------------------------------    -------------------
 
 
