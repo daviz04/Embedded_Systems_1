@@ -1,7 +1,0 @@
-Running: xsim.dir/MLOGIC_Sim_behav/xsimk.exe -simmode gui -wdb MLOGIC_Sim_behav.wdb -simrunnum 0 -socket 65439
-Design successfully loaded
-Design Loading Memory Usage: 19060 KB (Peak: 19060 KB)
-Design Loading CPU Usage: 62 ms
-Simulation completed
-Simulation Memory Usage: 19780 KB (Peak: 19780 KB)
-Simulation CPU Usage: 93 ms
